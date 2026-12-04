@@ -1,0 +1,374 @@
+/* public/assets/css/module1.css - Authentication & Module 1 styles matching Page 1 of Sample UI */
+
+/* Auth Page Body (Page 1) */
+.auth-page-body {
+    background: radial-gradient(circle at 50% 20%, #1e40af 0%, #172554 55%, #090e1a 100%);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 16px;
+    font-family: var(--font-sans, 'Inter', -apple-system, sans-serif);
+    color: #ffffff;
+    position: relative;
+    overflow-x: hidden;
+}
+
+/* Background ambient light mesh */
+.auth-page-body::before {
+    content: '';
+    position: absolute;
+    width: 600px;
+    height: 600px;
+    background: radial-gradient(circle, rgba(37, 99, 235, 0.25) 0%, rgba(29, 78, 216, 0) 70%);
+    top: 10%;
+    left: 50%;
+    transform: translateX(-50%);
+    pointer-events: none;
+    z-index: 0;
+}
+
+.auth-container {
+    width: 100%;
+    max-width: 440px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    z-index: 1;
+}
+
+/* Floating University Emblem & Title (Page 1) */
+.auth-brand-badge {
+    width: 52px;
+    height: 52px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    backdrop-filter: blur(8px);
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.auth-brand-badge svg {
+    width: 28px;
+    height: 28px;
+    color: #ffffff;
+}
+
+.auth-brand-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #ffffff;
+    letter-spacing: -0.02em;
+    margin-bottom: 2px;
+    text-align: center;
+}
+
+.auth-brand-subtitle {
+    font-size: 0.85rem;
+    color: #93c5fd;
+    letter-spacing: 0.02em;
+    margin-bottom: 24px;
+    text-align: center;
+}
+
+/* Auth Card */
+.auth-card {
+    background: #ffffff;
+    width: 100%;
+    padding: 36px 32px;
+    border-radius: 18px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(255, 255, 255, 0.1);
+    color: var(--text-body, #334155);
+}
+
+.auth-header {
+    margin-bottom: 24px;
+    text-align: left;
+}
+
+.auth-header h2 {
+    font-size: 1.35rem;
+    font-weight: 700;
+    color: var(--text-heading, #0f172a);
+    margin-bottom: 4px;
+}
+
+.auth-header p {
+    font-size: 0.84rem;
+    color: var(--text-muted, #64748b);
+    margin: 0;
+}
+
+.auth-form .form-group {
+    margin-bottom: 18px;
+}
+
+.auth-form .form-group label {
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--text-muted, #64748b);
+    margin-bottom: 6px;
+}
+
+.auth-form .form-control {
+    background-color: #f8fafc;
+    border: 1px solid var(--border-medium, #cbd5e1);
+    border-radius: 8px;
+    padding: 10px 14px;
+    font-size: 0.92rem;
+    color: #0f172a;
+    transition: all 0.15s ease;
+}
+
+.auth-form .form-control:focus {
+    background-color: #ffffff;
+    border-color: var(--brand-primary, #1d4ed8);
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.15);
+}
+
+/* Auth Action Button */
+.auth-submit-btn {
+    background-color: var(--brand-primary, #1d4ed8);
+    color: #ffffff !important;
+    font-weight: 600;
+    font-size: 0.92rem;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    width: 100%;
+    margin-top: 10px;
+    box-shadow: 0 2px 4px rgba(29, 78, 216, 0.3);
+    transition: background-color 0.15s ease, transform 0.12s ease;
+}
+
+.auth-submit-btn:hover {
+    background-color: var(--brand-primary-hover, #1e40af);
+    transform: translateY(-1px);
+}
+
+/* Security Notice Box (Page 1) */
+.auth-notice-box {
+    margin-top: 22px;
+    padding: 12px 14px;
+    background-color: #fffbeb;
+    border: 1px solid #fde68a;
+    border-radius: 8px;
+    font-size: 0.78rem;
+    color: #92400e;
+    line-height: 1.45;
+    text-align: center;
+}
+
+/* Auth Page Footer */
+.auth-footer-text {
+    margin-top: 24px;
+    font-size: 0.75rem;
+    color: rgba(255, 255, 255, 0.6);
+    text-align: center;
+    letter-spacing: 0.02em;
+}
+
+/* Sidebar Styling Rules (Navy Slate inspired by Sample UI) */
+.sidebar-brand {
+    padding: 22px 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.07);
+}
+
+.sidebar-brand-icon {
+    width: 36px;
+    height: 36px;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ffffff;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.sidebar-brand-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-brand-title {
+    font-size: 0.95rem;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.2;
+    letter-spacing: -0.01em;
+}
+
+.sidebar-brand-sub {
+    font-size: 0.7rem;
+    color: #94a3b8;
+}
+
+.sidebar-nav {
+    flex: 1;
+    padding: 16px 12px;
+    overflow-y: auto;
+}
+
+.sidebar-nav .nav-category {
+    padding: 16px 12px 6px;
+    font-size: 0.68rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #64748b;
+}
+
+.sidebar-nav .nav-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 9px 14px;
+    margin-bottom: 3px;
+    border-radius: 8px;
+    color: #cbd5e1;
+    font-size: 0.86rem;
+    font-weight: 500;
+    text-decoration: none;
+    transition: all 0.15s ease;
+    position: relative;
+}
+
+.sidebar-nav .nav-item svg,
+.sidebar-nav .nav-item .nav-icon {
+    width: 18px;
+    height: 18px;
+    color: #94a3b8;
+    flex-shrink: 0;
+    transition: color 0.15s ease;
+}
+
+.sidebar-nav .nav-item:hover {
+    background-color: rgba(255, 255, 255, 0.06);
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.sidebar-nav .nav-item:hover svg {
+    color: #ffffff;
+}
+
+/* Active Item Pill with Blue Indicator Dot (Sample UI) */
+.sidebar-nav .nav-item.active {
+    background-color: rgba(255, 255, 255, 0.1);
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.sidebar-nav .nav-item.active svg {
+    color: #60a5fa;
+}
+
+.sidebar-nav .nav-item {
+    position: relative;
+}
+
+.sidebar-nav .nav-item > span {
+    min-width: 0;
+    flex: 1 1 auto;
+    padding-right: 12px;
+}
+
+.sidebar-nav .nav-item.active::after {
+    content: '';
+    position: absolute;
+    right: 12px;
+    top: 50%;
+    transform: translateY(-50%);
+    flex: 0 0 6px;
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background-color: #3b82f6;
+    box-shadow: 0 0 6px rgba(59, 130, 246, 0.8);
+    pointer-events: none;
+}
+
+/* User Profile Widget at bottom of Sidebar */
+.sidebar-user-widget {
+    padding: 16px;
+    border-top: 1px solid rgba(255, 255, 255, 0.07);
+    background: rgba(0, 0, 0, 0.15);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar-user-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sidebar-user-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
+    color: #ffffff;
+    font-weight: 700;
+    font-size: 0.82rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.sidebar-user-meta {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+}
+
+.sidebar-user-name {
+    font-size: 0.86rem;
+    font-weight: 600;
+    color: #ffffff;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.sidebar-user-role {
+    font-size: 0.72rem;
+    color: #94a3b8;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.sidebar-logout-btn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.8rem;
+    font-weight: 500;
+    color: #94a3b8;
+    text-decoration: none;
+    padding: 6px 8px;
+    border-radius: 6px;
+    transition: all 0.15s ease;
+}
+
+.sidebar-logout-btn:hover {
+    color: #f87171;
+    background: rgba(239, 68, 68, 0.1);
+    text-decoration: none;
+}

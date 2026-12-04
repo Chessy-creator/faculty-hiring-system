@@ -1,0 +1,257 @@
+/* Unified button system.
+   Loaded after shared and module-specific styles so module rules cannot
+   accidentally reintroduce inconsistent button colors, rounding, or states. */
+:root {
+    --button-primary-bg: var(--brand-primary, #2457c5);
+    --button-primary-hover: var(--brand-primary-hover, #1d469f);
+    --button-primary-text: #ffffff;
+    --button-radius: var(--radius-sm, 8px);
+    --button-font-weight: 600;
+    --button-transition: background-color .15s ease, border-color .15s ease,
+        color .15s ease, box-shadow .15s ease;
+}
+
+/* Shared structure across the application's button families. */
+:is(.btn, .m3-btn, .m4-btn, .m5-btn, .m6-btn, .m8-btn, .m8-btn-sm,
+    .m5-tab-btn, .page-btn, .action-btn-icon, .btn-toggle-password,
+    .auth-submit-btn, .sidebar-logout-btn, .btn-print, .modal-close-btn) {
+    border-radius: var(--button-radius);
+    transition: var(--button-transition);
+}
+
+:is(.btn, .m3-btn, .m4-btn, .m5-btn, .m6-btn, .m8-btn, .m8-btn-sm,
+    .auth-submit-btn, .sidebar-logout-btn, .btn-print) {
+    font-weight: var(--button-font-weight);
+}
+
+/* Primary actions share the reference button's blue and hover treatment. */
+:is(.btn-primary, .m3-btn-primary, .m4-btn-primary, .m5-btn-primary,
+    .m6-btn-primary, .m8-btn-primary) {
+    background-color: var(--button-primary-bg);
+    border-color: var(--button-primary-bg);
+    color: var(--button-primary-text) !important;
+    box-shadow: 0 1px 2px rgba(36, 87, 197, .18);
+}
+:is(.btn-primary, .m3-btn-primary, .m4-btn-primary, .m5-btn-primary,
+    .m6-btn-primary, .m8-btn-primary):hover {
+    background-color: var(--button-primary-hover);
+    border-color: var(--button-primary-hover);
+    color: var(--button-primary-text) !important;
+    box-shadow: 0 2px 4px rgba(29, 70, 159, .22);
+    text-decoration: none;
+}
+:is(.btn-primary, .m3-btn-primary, .m4-btn-primary, .m5-btn-primary,
+    .m6-btn-primary, .m8-btn-primary):focus-visible {
+    outline: 2px solid rgba(36, 87, 197, .4);
+    outline-offset: 2px;
+}
+
+/* Secondary actions: consistent neutral surface and border. */
+:is(.btn-secondary, .btn-outline-secondary, .m3-btn-secondary,
+    .m4-btn-secondary, .m5-btn-secondary, .m6-btn-secondary,
+    .m8-btn-secondary) {
+    background-color: #f1f5f9;
+    border: 1px solid #cbd5e1;
+    color: #334155 !important;
+    box-shadow: none;
+}
+:is(.btn-secondary, .btn-outline-secondary, .m3-btn-secondary,
+    .m4-btn-secondary, .m5-btn-secondary, .m6-btn-secondary,
+    .m8-btn-secondary):hover {
+    background-color: #e2e8f0;
+    border-color: #b8c4d3;
+    color: #172338 !important;
+    text-decoration: none;
+}
+
+/* Outline and link actions keep their intended lightweight appearance. */
+:is(.btn-outline, .btn-outline-primary, .m3-btn-outline) {
+    border: 1px solid var(--brand-primary-border, #c8d9fb);
+    border-radius: var(--button-radius);
+}
+:is(.btn-outline, .btn-outline-primary, .m3-btn-outline):hover {
+    border-color: var(--button-primary-bg);
+    background-color: var(--brand-primary-light, #edf4ff);
+    color: var(--button-primary-hover) !important;
+}
+:is(.btn-link, .btn-sm.btn-link) {
+    border-color: transparent;
+    box-shadow: none;
+}
+
+/* Semantic variants retain their distinct meaning while sharing geometry. */
+:is(.btn-success, .m5-btn-success, .m8-btn-success) {
+    background-color: #059669;
+    border-color: #059669;
+    color: #ffffff !important;
+}
+:is(.btn-success, .m5-btn-success, .m8-btn-success):hover {
+    background-color: #047857;
+    border-color: #047857;
+    color: #ffffff !important;
+}
+:is(.btn-danger, .m5-btn-danger, .m8-btn-danger) {
+    background-color: #dc2626;
+    border-color: #dc2626;
+    color: #ffffff !important;
+}
+:is(.btn-danger, .m5-btn-danger, .m8-btn-danger):hover {
+    background-color: #b91c1c;
+    border-color: #b91c1c;
+    color: #ffffff !important;
+}
+.m3-btn-ai {
+    background-color: #6d28d9 !important;
+    border-color: #6d28d9 !important;
+    color: #ffffff !important;
+}
+.m3-btn-ai:hover {
+    background-color: #5b21b6 !important;
+    border-color: #5b21b6 !important;
+}
+
+/* Size variants retain their compact/large intent, not their old radius. */
+:is(.btn-sm, .m3-btn-sm, .m5-btn-sm, .m6-btn-sm, .m8-btn-sm) {
+    border-radius: var(--button-radius);
+}
+:is(.btn-lg) { border-radius: var(--button-radius); }
+
+/* Controls with specialized geometry/behavior; normalize only the shared finish. */
+.action-btn-icon, .modal-close-btn, .btn-icon {
+    border-radius: var(--button-radius);
+}
+.action-btn-icon:hover, .btn-icon:hover {
+    border-color: #c8d9fb;
+    background-color: #edf4ff;
+    color: var(--button-primary-hover);
+}
+.btn-toggle-password { border-radius: 4px; }
+.btn-toggle-password:hover { color: var(--button-primary-bg); }
+.page-btn { border-radius: var(--button-radius); }
+.page-btn.active {
+    background-color: var(--button-primary-bg);
+    border-color: var(--button-primary-bg);
+    color: #ffffff;
+}
+.page-btn:hover:not(.active):not(.disabled) {
+    border-color: var(--button-primary-bg);
+    color: var(--button-primary-hover);
+}
+:is(.auth-submit-btn, .sidebar-logout-btn):focus-visible,
+.btn-toggle-password:focus-visible, .action-btn-icon:focus-visible,
+.page-btn:focus-visible, .modal-close-btn:focus-visible {
+    outline: 2px solid rgba(36, 87, 197, .4);
+    outline-offset: 2px;
+}
+:is(button, .btn, .m3-btn, .m4-btn, .m5-btn, .m6-btn, .m8-btn,
+    .m8-btn-sm, .page-btn):disabled,
+:is(button, .btn, .m3-btn, .m4-btn, .m5-btn, .m6-btn, .m8-btn,
+    .m8-btn-sm, .page-btn).disabled {
+    cursor: not-allowed;
+}
+
+/* Module 3 has legacy !important declarations; explicitly normalize those variants. */
+.m3-btn-primary,
+.m3-filter-buttons .m3-btn-primary,
+.m3-header-action .m3-btn-primary {
+    background-color: var(--button-primary-bg) !important;
+    border-color: var(--button-primary-bg) !important;
+    color: #ffffff !important;
+}
+.m3-btn-primary:hover,
+.m3-filter-buttons .m3-btn-primary:hover,
+.m3-header-action .m3-btn-primary:hover,
+.m3-btn-primary:focus-visible,
+.m3-filter-buttons .m3-btn-primary:focus-visible,
+.m3-header-action .m3-btn-primary:focus-visible {
+    background-color: var(--button-primary-hover) !important;
+    border-color: var(--button-primary-hover) !important;
+    color: #ffffff !important;
+}
+.m3-btn-outline {
+    border-color: var(--border-medium, #cbd5e1) !important;
+    border-radius: var(--button-radius) !important;
+}
+.m3-btn-outline:hover {
+    background-color: var(--brand-primary-light, #edf4ff) !important;
+    border-color: var(--button-primary-bg) !important;
+    color: var(--button-primary-hover) !important;
+}
+
+/* Module 8 coverage: include both full-size and compact actions explicitly.
+   Keep action meaning (primary/secondary/success/danger) while unifying finish. */
+.m8-btn,
+.m8-btn-sm {
+    box-sizing: border-box;
+    border: 1px solid transparent;
+    border-radius: var(--button-radius, 6px);
+    font-family: inherit;
+    font-weight: var(--button-font-weight, 600);
+    line-height: 1.35;
+    text-decoration: none;
+    transition: var(--button-transition);
+}
+.m8-btn {
+    padding: 8px 16px;
+    min-height: 38px;
+    font-size: .9rem;
+}
+.m8-btn-sm {
+    padding: 5px 10px;
+    min-height: 32px;
+    font-size: .8rem;
+}
+.m8-btn-primary,
+.m8-btn-sm.m8-btn-primary {
+    background-color: var(--button-primary-bg) !important;
+    border-color: var(--button-primary-bg) !important;
+    color: #fff !important;
+}
+.m8-btn-primary:hover,
+.m8-btn-sm.m8-btn-primary:hover {
+    background-color: var(--button-primary-hover) !important;
+    border-color: var(--button-primary-hover) !important;
+    color: #fff !important;
+}
+.m8-btn-secondary,
+.m8-btn-sm.m8-btn-secondary {
+    background-color: #f1f5f9 !important;
+    border-color: #cbd5e1 !important;
+    color: #334155 !important;
+}
+.m8-btn-secondary:hover,
+.m8-btn-sm.m8-btn-secondary:hover {
+    background-color: #e2e8f0 !important;
+    border-color: #b8c4d3 !important;
+    color: #172338 !important;
+}
+.m8-btn-success,
+.m8-btn-sm.m8-btn-success {
+    background-color: #059669 !important;
+    border-color: #059669 !important;
+    color: #fff !important;
+}
+.m8-btn-success:hover,
+.m8-btn-sm.m8-btn-success:hover {
+    background-color: #047857 !important;
+    border-color: #047857 !important;
+    color: #fff !important;
+}
+.m8-btn-danger,
+.m8-btn-sm.m8-btn-danger {
+    background-color: #dc2626 !important;
+    border-color: #dc2626 !important;
+    color: #fff !important;
+}
+.m8-btn-danger:hover,
+.m8-btn-sm.m8-btn-danger:hover {
+    background-color: #b91c1c !important;
+    border-color: #b91c1c !important;
+    color: #fff !important;
+}
+.m8-btn:focus-visible,
+.m8-btn-sm:focus-visible {
+    outline: 2px solid rgba(36, 87, 197, .4);
+    outline-offset: 2px;
+}
+

@@ -1,0 +1,12 @@
+/* Program Head interview outcome — scoped to the recommendation section. */
+.fhs-ph-recommendation { margin-top:18px; padding:16px; border:1px solid #dce5f1; border-radius:10px; background:#f6f8fb; min-width:0; }
+.fhs-ph-recommendation h4 { margin:0 0 16px; color:#172b4e; font-size:.95rem; font-weight:700; }
+.fhs-ph-recommendation .m5-form-group { margin-bottom:14px; }
+.fhs-ph-recommendation .fhs-ph-recommendation-choice { max-width:560px; }
+.m5-page-wrapper .fhs-ph-recommendation textarea.m5-input { min-height:76px; resize:vertical; }
+.fhs-ph-recommendation-footer { border-top:1px solid #dce5f1; padding-top:14px; display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:12px 24px; }
+.fhs-ph-recommendation-outcomes { flex:1 1 300px; min-width:0; font-size:.82rem; color:#43556d; line-height:1.5; }
+.fhs-ph-recommendation-outcomes p { margin:0 0 4px; }
+.fhs-ph-recommendation-outcomes p:last-child { margin-bottom:0; }
+.fhs-ph-recommendation-footer .m5-btn { min-height:42px; white-space:normal; text-align:center; margin-left:auto; }
+@media(max-width:680px) { .fhs-ph-recommendation { padding:12px; } .fhs-ph-recommendation-footer .m5-btn { width:100%; margin-left:0; } }

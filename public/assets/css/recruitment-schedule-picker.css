@@ -1,0 +1,13 @@
+/* Compact native scheduling fields. No duplicate calendar or custom time dropdown. */
+.fhs-schedule-original { position:absolute!important; width:1px!important; height:1px!important; opacity:0!important; pointer-events:none!important; }
+.fhs-schedule-picker { margin-top:7px; max-width:490px; }
+.fhs-schedule-picker-fields { display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+.fhs-schedule-field { display:flex; flex-direction:column; gap:5px; min-width:0; font-size:12px; font-weight:600; color:#42526b; }
+.fhs-schedule-field input { width:100%; min-width:0; box-sizing:border-box; padding:10px 12px; background:#fff; color:#1a2942; border:1px solid #ccd5e3; border-radius:7px; font:inherit; font-size:14px; }
+.fhs-schedule-field input:focus { outline:2px solid #8eb4f9; outline-offset:1px; }
+.fhs-schedule-field input:disabled { background:#f4f6f9; color:#9ba6b6; }
+.fhs-schedule-help { margin:8px 0 0; font-size:12px; color:#63738c; }
+.fhs-schedule-status { margin:5px 0 0; font-size:12px; color:#2753a1; }
+.fhs-schedule-status:empty { display:none; }
+.fhs-schedule-inactive { opacity:.55; pointer-events:none; }
+@media(max-width:380px) { .fhs-schedule-picker-fields { grid-template-columns:1fr; } }

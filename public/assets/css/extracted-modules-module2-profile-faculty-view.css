@@ -1,0 +1,19 @@
+/* Extracted stylesheet; formerly embedded in modules-module2-profile-faculty-view */
+@media print {
+
+@page { size: A4 portrait; margin: 12mm; }
+html, body { background: #fff !important; }
+.app-navbar, .app-sidebar, .app-footer { display: none !important; }
+.app-layout { display: block !important; min-height: 0 !important; width: 100% !important; background: #fff !important; }
+.main-content { display: block !important; width: 100% !important; margin: 0 !important; padding: 0 !important; background: #fff !important; }
+.main-content > .container-fluid { max-width: none !important; margin: 0 !important; padding: 0 !important; }
+.status-banner-success, .workflow-stepper { break-inside: avoid; page-break-inside: avoid; }
+.section-toolbar > .d-flex { display: none !important; }
+.nav-tabs-strip { display: none !important; }
+.profile-identity-block > a { display: none !important; }
+.faculty-stats-strip, .card { break-inside: avoid; page-break-inside: avoid; box-shadow: none !important; }
+.meta-grid-3 { break-inside: avoid; page-break-inside: avoid; }
+.meta-grid-3 + div form { display: none !important; }
+
+}
+

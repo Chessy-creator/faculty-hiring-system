@@ -1,0 +1,39 @@
+/* System Administration extension. Keep shared Developer technical CSS untouched. */
+/* System Administrator monitoring, audit filters and incident tracking. */
+.tech-grid-three { grid-template-columns: repeat(3, minmax(0,1fr)); }
+.tech-value-compact { font-size: clamp(1rem,1.35vw,1.2rem); }
+.tech-filter-form { display: flex; flex-wrap: wrap; align-items: flex-end; gap: 12px; margin-bottom: 15px; }
+.tech-filter-form label { display: grid; gap: 5px; flex: 1 1 150px; color: #40536b; font-size: .82rem; font-weight: 600; }
+.tech-filter-form input,.tech-form select,.tech-form textarea,.tech-form input[type=text] { font: inherit; border-radius: 7px; border: 1px solid #cbd5e1; background: white; color: #142a44; padding: 9px 11px; min-height: 40px; box-sizing: border-box; width: 100%; }
+.tech-filter-form button,.tech-filter-form > a { margin: 0; min-height: 40px; display: inline-flex; align-items: center; }
+.tech-form-single { display: flex; flex-direction: column; max-width: none; gap: 13px; align-items: stretch; }
+.tech-form-single > label { display: grid; gap: 5px; margin: 0; }
+.tech-form-single > button { align-self: flex-start; }
+.tech-form-single textarea { resize: vertical; }
+.tech-form-single select { display: block; }
+.tech-cell-note { display: block; color: #64748b; margin-top: 3px; overflow-wrap: anywhere; }
+.tech-pagination { display: flex; justify-content: center; align-items: center; gap: 18px; padding-top: 20px; color: #50647e; }
+.tech-pagination a,.tech-filter-pills a { border: 1px solid #cbd5e1; padding: 7px 11px; border-radius: 7px; text-decoration: none; color: #1d4c7c; }
+.tech-pagination a:hover,.tech-filter-pills a:hover,.tech-filter-pills .is-current { background: #eef5fd; border-color: #80a9d3; }
+.tech-incidents-layout { grid-template-columns: minmax(0,1.4fr) minmax(280px,.85fr); }
+.tech-filter-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 17px; font-size: .81rem; }
+.tech-incident-list { display: grid; gap: 12px; }
+.tech-incident { border: 1px solid #e2e8f0; border-radius: 9px; padding: 16px; min-width: 0; }
+.tech-incident-title { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 8px; color: #172c46; }
+.tech-incident-title strong { overflow-wrap: anywhere; }
+.tech-incident .tech-help { margin: 9px 0; }
+.tech-description { margin: 10px 0; white-space: normal; line-height: 1.5; overflow-wrap: anywhere; }
+.tech-incident-editor { margin-top: 12px; border-top: 1px solid #edf1f6; padding-top: 11px; }
+.tech-incident-editor summary { color: #1d4c7c; cursor: pointer; font-weight: 600; }
+.tech-incident-editor form { margin-top: 13px; }
+@media (max-width: 1050px) { .tech-grid-three { grid-template-columns: repeat(2,minmax(0,1fr)); } .tech-incidents-layout { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .tech-grid-three { grid-template-columns: 1fr; } }
+
+/* Audit Logs: keep identifiers readable when columns become narrow. */
+.tech-audit-table { min-width: 1050px; }
+.tech-audit-table th:first-child,
+.tech-audit-table td:first-child { min-width: 60px; white-space: nowrap; overflow-wrap: normal; word-break: normal; }
+.tech-audit-table th:nth-child(5),
+.tech-audit-table td:nth-child(5) { min-width: 75px; white-space: nowrap; overflow-wrap: normal; word-break: normal; }
+.tech-audit-table th:nth-child(7),
+.tech-audit-table td:nth-child(7) { min-width: 125px; overflow-wrap: normal; word-break: normal; }

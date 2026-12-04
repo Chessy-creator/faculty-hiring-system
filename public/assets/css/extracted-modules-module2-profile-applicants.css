@@ -1,0 +1,18 @@
+/* Extracted stylesheet; formerly embedded in modules-module2-profile-applicants */
+@media print {
+
+@page { size: A4 portrait; margin: 12mm; }
+html, body { background: #fff !important; }
+.app-navbar, .app-sidebar, .app-footer { display: none !important; }
+.app-layout { display: block !important; min-height: 0 !important; width: 100% !important; background: #fff !important; }
+.main-content { display: block !important; width: 100% !important; margin: 0 !important; padding: 0 !important; background: #fff !important; }
+.section-toolbar { margin-bottom: 16px !important; }
+.section-toolbar > .d-flex { display: none !important; }
+.main-content .card.mb-4 { display: none !important; }
+.table-container { width: 100% !important; border: 1px solid #cbd5e1 !important; box-shadow: none !important; overflow: visible !important; }
+.table-container table { width: 100% !important; }
+.table-container th:last-child, .table-container td:last-child { display: none !important; }
+.table-container tr { break-inside: avoid; page-break-inside: avoid; }
+
+}
+

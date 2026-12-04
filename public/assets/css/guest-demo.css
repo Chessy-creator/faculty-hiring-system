@@ -1,0 +1,86 @@
+.guest-panel-section {display:grid;gap:8px;margin:12px 0;}
+.guest-link-row {display:flex;align-items:center;gap:8px;}
+.guest-link-row input {min-width:0;flex:1;}
+.guest-link-row button {white-space:nowrap;}
+.guest-panel-section small {display:block;color:#64748b;}
+.guest-renew {font-size:.82rem;}
+[data-guest-count] {margin:8px 0;}
+[data-guest-count] input[type="number"] {display:block;width:88px;max-width:100%;}
+body.guest-demo-page {margin:0;background:#f3f6fa;color:#17243a;font:14px/1.5 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;}
+.guest-demo-shell {max-width:1000px;margin:0 auto;padding:28px 16px 48px;}
+.guest-demo-brand {display:flex;align-items:center;gap:12px;margin-bottom:22px;}
+.guest-demo-brand h1 {font-size:1.15rem;margin:0;}
+.guest-demo-brand p {margin:0;color:#64748b;}
+.guest-demo-shell .m5-card {padding:22px;border:1px solid #dce4ee;border-radius:12px;background:#fff;}
+.guest-demo-shell .m5-card h2 {font-size:1.25rem;margin-top:0;}
+.guest-demo-shell label[for="guest-evaluator-name"] {font-weight:650;color:#475569;font-size:.8rem;}
+.guest-demo-shell .m5-demo-paper-details input {width:100%;box-sizing:border-box;}
+.guest-demo-shell .m5-demo-form-table {min-width:570px;}
+.guest-demo-shell .m5-demo-progress-fill {transition:width .2s;}
+@media(max-width:600px){.guest-demo-shell{padding:16px 10px 32px;}.guest-demo-shell .m5-card{padding:14px;}.guest-link-row{flex-wrap:wrap;}.guest-link-row input{flex-basis:100%;}}
+
+.guest-demo-page *, .guest-demo-page *::before, .guest-demo-page *::after {box-sizing:border-box;}
+
+.guest-name-confirm {display:grid;gap:8px;margin:18px 0;max-width:480px;}
+.guest-name-confirm button {justify-self:start;}
+.guest-name-confirm a {color:#245ac4;font-size:.85rem;}
+.guest-lock-message {color:#64748b;font-size:.85rem;}
+.guest-rubric-fieldset {border:0;padding:0;margin:0;min-width:0;width:100%;display:grid;gap:16px;}
+.guest-rubric-fieldset:disabled {opacity:.46;cursor:not-allowed;}
+.guest-rubric-fieldset:disabled input,.guest-rubric-fieldset:disabled select,.guest-rubric-fieldset:disabled textarea,.guest-rubric-fieldset:disabled button {cursor:not-allowed;}
+
+/* The public guest page does not load the authenticated layout's global tokens. */
+body.guest-demo-page {
+    --brand-primary: #1d4ed8;
+    --brand-primary-hover: #1e40af;
+}
+.guest-demo-page .m5-btn-primary {
+    background-color: var(--brand-primary);
+    border-color: var(--brand-primary);
+    color: #fff !important;
+    min-height: 42px;
+    white-space: normal;
+    text-align: center;
+}
+.guest-demo-page .m5-btn-primary:hover:not(:disabled) {
+    background-color: var(--brand-primary-hover);
+    border-color: var(--brand-primary-hover);
+}
+.guest-demo-page .m5-btn-primary:focus-visible { outline: 2px solid #2563eb; outline-offset: 3px; }
+.guest-demo-page .m5-btn-primary:disabled {
+    background-color: #94a3b8;
+    border-color: #94a3b8;
+    color: #fff !important;
+    box-shadow: none;
+    cursor: not-allowed;
+}
+.guest-demo-page .m5-actions { padding-top: 16px; border-top: 1px solid #e2e8f0; margin-top: 4px; }
+
+/* Guest allocation and submission details within the panel manager. */
+.m5-evaluator-panel .guest-panel-section {
+    margin: 0;
+    padding: 18px;
+    gap: 10px;
+    min-width: 0;
+    background: var(--surface-subtle, #f8fafc);
+}
+.m5-evaluator-panel .guest-panel-section:hover { border-color: #e2e8f0; background: var(--surface-subtle, #f8fafc); }
+.m5-evaluator-panel .guest-panel-section > strong { font-size: .95rem; }
+.m5-evaluator-panel [data-guest-count] { display: grid; gap: 6px; margin: 4px 0 0; }
+.m5-evaluator-panel [data-guest-count] input[type="number"] { width: 88px; }
+.m5-evaluator-panel .guest-panel-section small { line-height: 1.55; }
+.m5-evaluator-panel .guest-panel-results {
+    display: grid;
+    gap: 8px;
+    border-top: 1px solid #dbe3ee;
+    padding-top: 12px;
+    margin-top: 4px;
+    min-width: 0;
+}
+.m5-evaluator-panel .guest-link-row { gap: 10px; }
+.m5-evaluator-panel .guest-renew { display: flex; align-items: flex-start; gap: 8px; line-height: 1.5; }
+.m5-evaluator-panel .guest-renew input { flex: 0 0 auto; margin: 3px 0 0; }
+@media (max-width: 600px) {
+    .m5-evaluator-panel .guest-panel-section { padding: 14px; }
+    .guest-demo-page .m5-actions > .m5-btn { width: 100%; }
+}

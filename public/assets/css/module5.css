@@ -1,0 +1,698 @@
+/* public/assets/css/module5.css - Workflow & Review Views matching Sample UI Design Concept */
+
+.m5-page-wrapper {
+    width: 100%;
+    margin: 0 auto;
+}
+
+/* Applicant Context Navigation Bar */
+.m5-context-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 10px 18px;
+    margin-bottom: 24px;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+
+.m5-context-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-right: 4px;
+}
+
+.m5-context-nav a {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 12px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 0.825rem;
+    font-weight: 600;
+    color: #334155;
+    text-decoration: none;
+    transition: all 0.15s ease;
+}
+
+.m5-context-nav a:hover {
+    background: #eff6ff;
+    border-color: #bfdbfe;
+    color: #1d4ed8;
+    transform: translateY(-1px);
+}
+
+.m5-context-nav a.active {
+    background: #1d4ed8;
+    border-color: #1d4ed8;
+    color: #ffffff;
+}
+
+/* Section Toolbar */
+.section-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.section-toolbar h2 {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 4px 0;
+    letter-spacing: -0.02em;
+}
+
+/* Grid Layout */
+.m5-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.95fr);
+    gap: 24px;
+    align-items: start;
+}
+
+@media (max-width: 960px) {
+    .m5-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Cards & Surfaces */
+.m5-card {
+    background: var(--surface-card);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 24px;
+    box-shadow: var(--shadow-card);
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.m5-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 16px;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #f1f5f9;
+    gap: 12px;
+}
+
+.m5-card-title {
+    font-size: var(--font-size-section-title, 1.25rem);
+    font-weight: 700;
+    color: var(--text-heading);
+    margin: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* Badges */
+.m5-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 12px;
+    background: var(--status-info-bg);
+    color: var(--status-info-text);
+    border: 1px solid var(--status-info-border);
+    border-radius: var(--radius-full);
+    font-size: 0.78rem;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.m5-sub-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 10px;
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* Applicant Info Key-Value Grid (Fixes squished text!) */
+.m5-info-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 22px;
+}
+
+@media (max-width: 560px) {
+    .m5-info-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.m5-info-item {
+    display: flex;
+    flex-direction: column;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 12px 16px;
+    transition: border-color 0.15s ease, background 0.15s ease;
+}
+
+.m5-info-item:hover {
+    border-color: #cbd5e1;
+    background: #f1f5f9;
+}
+
+.m5-info-label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #64748b;
+    margin-bottom: 4px;
+}
+
+.m5-info-value {
+    display: block;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #0f172a;
+    word-break: break-word;
+}
+
+/* Form Styles */
+.m5-form {
+    margin-top: 20px;
+}
+
+.m5-form-group {
+    margin-bottom: 18px;
+}
+
+.m5-label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #475569;
+}
+
+.m5-input {
+    width: 100%;
+    min-height: 42px;
+    padding: 10px 14px;
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    font-family: inherit;
+    font-size: 0.92rem;
+    color: #0f172a;
+    outline: none;
+    box-sizing: border-box;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+textarea.m5-input {
+    min-height: 96px;
+    line-height: 1.5;
+}
+
+.m5-input:focus {
+    border-color: #1d4ed8;
+    box-shadow: 0 0 0 3px rgba(29, 78, 216, 0.12);
+}
+
+.m5-actions {
+    margin-top: 20px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+/* Buttons */
+.m5-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 9px 18px;
+    border-radius: var(--button-radius, 8px);
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    text-decoration: none;
+    border: 1px solid transparent;
+    transition: all 0.15s ease-in-out;
+    white-space: nowrap;
+}
+
+.m5-btn-primary {
+    background: var(--brand-primary);
+    color: #ffffff !important;
+    box-shadow: 0 1px 2px rgba(36, 87, 197, 0.18);
+}
+
+.m5-btn-primary:hover {
+    background: var(--brand-primary-hover);
+    color: #ffffff !important;
+    box-shadow: 0 2px 4px rgba(29, 70, 159, 0.22);
+    text-decoration: none;
+}
+
+.m5-btn-secondary {
+    background: #ffffff;
+    color: #334155 !important;
+    border: 1px solid #cbd5e1;
+}
+
+.m5-btn-secondary:hover {
+    background: #f8fafc;
+    border-color: #94a3b8;
+    color: #0f172a !important;
+    text-decoration: none;
+}
+
+.m5-btn-sm {
+    padding: 6px 12px;
+    font-size: 0.82rem;
+}
+
+/* Workflow History Timeline */
+.m5-timeline {
+    position: relative;
+    padding-left: 18px;
+}
+
+.m5-timeline::before {
+    content: '';
+    position: absolute;
+    top: 6px;
+    bottom: 6px;
+    left: 4px;
+    width: 2px;
+    background: #e2e8f0;
+}
+
+.m5-timeline-item {
+    position: relative;
+    padding: 14px 16px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 3px solid #1d4ed8;
+    border-radius: 0 10px 10px 0;
+    margin-bottom: 14px;
+    transition: all 0.15s ease;
+}
+
+.m5-timeline-item:hover {
+    background: #ffffff;
+    border-color: #cbd5e1;
+    border-left-color: #1d4ed8;
+    box-shadow: 0 2px 6px rgba(15, 23, 42, 0.05);
+}
+
+.m5-timeline-dot {
+    position: absolute;
+    left: -22px;
+    top: 18px;
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #1d4ed8;
+    border: 2px solid #ffffff;
+    box-shadow: 0 0 0 2px #bfdbfe;
+}
+
+.m5-tl-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 8px;
+    margin-bottom: 4px;
+}
+
+.m5-timeline-item strong {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.m5-tl-date {
+    font-size: 0.75rem;
+    font-weight: 500;
+    color: #64748b;
+    white-space: nowrap;
+}
+
+.m5-tl-by {
+    font-size: 0.8rem;
+    color: #475569;
+    margin: 0 0 6px 0;
+    font-weight: 500;
+}
+
+.m5-tl-remarks {
+    font-size: 0.85rem;
+    color: #1e293b;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 8px 12px;
+    margin: 6px 0 0 0;
+    line-height: 1.45;
+}
+
+/* Empty History State */
+.m5-history-empty {
+    text-align: center;
+    padding: 36px 20px;
+    color: #64748b;
+}
+
+.m5-history-empty-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    background: #f1f5f9;
+    color: #94a3b8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 12px;
+}
+
+/* Alerts */
+.m5-alert {
+    padding: 12px 16px;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    font-weight: 500;
+    margin-bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.m5-alert-success {
+    background: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #166534;
+}
+
+.m5-alert-danger {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #991b1b;
+}
+
+.m5-alert-secondary {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    color: #475569;
+}
+
+/* Workflow Stage Tabs (Page 5 Queue) */
+.m5-tabs-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    background: #f1f5f9;
+    padding: 6px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
+
+.m5-tab-btn {
+    padding: 7px 14px;
+    border-radius: 7px;
+    font-size: 0.825rem;
+    font-weight: 600;
+    color: #64748b;
+    text-decoration: none;
+    transition: all 0.15s ease;
+}
+
+.m5-tab-btn:hover {
+    color: #171f33;
+    background: rgba(255, 255, 255, 0.6);
+}
+
+.m5-tab-btn.active {
+    background: #111c38;
+    color: #1d4ed8;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.08);
+}
+
+/* Workflow Table */
+.m5-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.m5-table th {
+    background: #f8fafc;
+    padding: 12px 16px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: #64748b;
+    border-bottom: 1px solid #e2e8f0;
+    text-align: left;
+}
+
+.m5-table td {
+    padding: 14px 16px;
+    font-size: 0.88rem;
+    border-bottom: 1px solid #f1f5f9;
+    vertical-align: middle;
+}
+
+.m5-table tr:hover td {
+    background: #f8fafc;
+}
+
+.m5-empty {
+    text-align: center;
+    padding: 40px 20px;
+    color: #64748b;
+}
+
+/* Demo Evaluation Specifics */
+.m5-demo-info-card {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 20px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #1e40af;
+    font-size: 0.9rem;
+}
+
+.m5-rubric-card {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 14px;
+}
+
+.m5-rubric-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.m5-rubric-title {
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.m5-rubric-max {
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: #64748b;
+    background: #ffffff;
+    padding: 2px 8px;
+    border-radius: 12px;
+    border: 1px solid #e2e8f0;
+}
+/* Shared teaching-demonstration calendar */
+.m5-schedule-calendar{margin:1.25rem 0;padding:1rem;border:1px solid #dbe2ed;border-radius:12px;background:#fff}
+.m5-schedule-calendar-heading{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap}
+.m5-schedule-calendar-heading h3{font-size:1rem;margin:0}
+.m5-schedule-calendar-nav{display:flex;align-items:center;gap:.85rem}
+.m5-schedule-calendar-nav a{padding:.3rem .65rem;border:1px solid #dbe2ed;border-radius:6px;text-decoration:none}
+.m5-calendar-help{font-size:.82rem;color:#64748b;margin:.5rem 0 1rem}
+.m5-calendar-grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}
+.m5-calendar-weekday{text-align:center;font-size:.75rem;font-weight:700;color:#64748b;padding:.4rem}
+.m5-calendar-day,.m5-calendar-empty{min-height:78px;padding:.35rem;border:1px solid #e2e8f0;border-radius:6px;min-width:0}
+.m5-calendar-date{font-size:.8rem;font-weight:700}
+.m5-calendar-event{background:#dbeafe;color:#1e40af;border-radius:5px;padding:.25rem;margin-top:.25rem;font-size:.7rem;overflow-wrap:anywhere}
+.m5-calendar-event span{display:block}
+@media(max-width:680px){.m5-calendar-day,.m5-calendar-empty{min-height:50px;padding:.2rem}.m5-calendar-event{font-size:.62rem}.m5-calendar-grid{gap:2px}}
+
+/* Unified scheduling card layout */
+.m5-demo-calendar-panel,.m5-demo-arrangement-panel{margin-bottom:1rem}
+.m5-demo-calendar-panel .m5-schedule-calendar{margin:0;padding:0;border:0;background:transparent}
+.m5-demo-arrangement-panel .m5-form{display:block}
+.m5-demo-arrangement-panel .m5-form-group{margin-bottom:1rem}
+.m5-demo-arrangement-panel .m5-actions{display:flex;justify-content:flex-end;margin-top:1rem}
+
+/* Visually distinct scheduling sections, matching interview pages */
+.m5-demo-calendar-panel {display:block; margin:0 0 28px; padding:24px; background:#fff; border:1px solid #dbe2ed; border-radius:14px; box-shadow:0 2px 5px rgba(15,23,42,.04)}
+.m5-demo-arrangement-panel {display:block; margin:0 0 28px; padding:24px; background:#fff; border:1px solid #dbe2ed; border-radius:14px; box-shadow:0 2px 5px rgba(15,23,42,.04)}
+.m5-demo-calendar-panel .m5-schedule-calendar {margin:0; padding:0; border:0; border-radius:0; background:transparent}
+.m5-demo-calendar-panel .m5-schedule-calendar-heading {padding-bottom:14px; border-bottom:1px solid #e2e8f0; margin-bottom:12px}
+.m5-demo-arrangement-panel .m5-card-header {margin-bottom:20px; padding-bottom:14px; border-bottom:1px solid #e2e8f0}
+@media(max-width:680px){.m5-demo-calendar-panel,.m5-demo-arrangement-panel{padding:14px;margin-bottom:20px}}
+
+/* Teaching demonstration: compact rubric scoring workspace */
+.m5-demo-evaluation-layout { grid-template-columns: minmax(0, 1.7fr) minmax(280px, .8fr); }
+.m5-demo-evaluation-layout > .m5-card:first-child { grid-row: span 2; }
+.m5-demo-scoring { margin: 1.25rem 0 1.5rem; }
+.m5-demo-scoring-heading { display:flex; justify-content:space-between; align-items:center; gap:1rem; margin-bottom:.75rem; }
+.m5-demo-scoring-heading h4,.m5-demo-feedback-heading h4 { margin:0 0 .25rem; font-size:1rem; color:#172b4d; }
+.m5-demo-scoring-heading p,.m5-demo-feedback-heading p { margin:0; color:#64748b; font-size:.84rem; }
+.m5-demo-scoring-count { white-space:nowrap; font-weight:700; color:#1d4ed8; background:#eff6ff; border-radius:20px; padding:.4rem .75rem; font-size:.8rem; }
+.m5-demo-progress-track { height:7px; background:#e2e8f0; border-radius:20px; overflow:hidden; margin-bottom:1rem; }
+.m5-demo-progress-fill { width:0; height:100%; background:#2563eb; border-radius:20px; transition:width .2s ease; }
+.m5-demo-rubric-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; }
+.m5-demo-rubric-item { margin:0; display:flex; flex-direction:column; min-width:0; padding:14px; transition:border-color .15s,background .15s; }
+.m5-demo-rubric-item.m5-demo-scored { border-color:#93c5fd; background:#f8fbff; }
+.m5-demo-rubric-item .m5-rubric-header { gap:8px; margin-bottom:9px; }
+.m5-demo-criterion-index { font-size:.7rem; font-weight:700; color:#64748b; text-transform:uppercase; letter-spacing:.04em; }
+.m5-demo-rubric-item .m5-rubric-title { display:block; margin-bottom:12px; line-height:1.4; flex:1; }
+.m5-demo-rubric-item .m5-input { width:100%; margin-top:auto; }
+.m5-demo-feedback-heading { border-top:1px solid #e2e8f0; padding-top:1.25rem; margin:0 0 1.1rem; }
+@media(max-width:1200px){.m5-demo-evaluation-layout{grid-template-columns:1fr}.m5-demo-evaluation-layout > .m5-card:first-child{grid-row:auto}}
+@media(max-width:640px){.m5-demo-rubric-grid{grid-template-columns:1fr}.m5-demo-scoring-heading{align-items:flex-start;flex-direction:column}}
+
+/* Evaluation sidebar: keep progress and history together without grid gaps */
+.m5-demo-evaluation-layout > .m5-card:first-child { grid-row:auto; }
+.m5-demo-sidebar { display:flex; flex-direction:column; gap:20px; min-width:0; align-self:start; }
+.m5-demo-sidebar > .m5-card { min-width:0; }
+.m5-demo-sidebar .m5-timeline { padding-left:18px; }
+.m5-demo-sidebar .m5-timeline-item { padding:12px 13px; margin-bottom:10px; border-radius:8px; }
+.m5-demo-sidebar .m5-timeline-item:last-child { margin-bottom:0; }
+.m5-demo-sidebar .m5-tl-header { flex-wrap:wrap; align-items:flex-start; gap:4px 12px; }
+.m5-demo-sidebar .m5-tl-header strong { font-size:.82rem; line-height:1.4; overflow-wrap:anywhere; }
+.m5-demo-sidebar .m5-tl-date { white-space:normal; font-size:.73rem; }
+.m5-demo-sidebar .m5-tl-remarks { overflow-wrap:anywhere; font-size:.8rem; line-height:1.5; }
+@media(max-width:1200px) { .m5-demo-sidebar { width:100%; } }
+
+/* Calendar: fixed-height weeks with independently scrollable event lists */
+.m5-schedule-calendar .m5-calendar-grid { align-items:stretch; grid-auto-rows: minmax(0, auto); gap:5px; }
+.m5-schedule-calendar .m5-calendar-day, .m5-schedule-calendar .m5-calendar-empty { height:132px; min-height:0; min-width:0; overflow:hidden; box-sizing:border-box; }
+.m5-schedule-calendar .m5-calendar-day { display:flex; flex-direction:column; padding:7px; }
+.m5-schedule-calendar .m5-calendar-date { flex:none; margin-bottom:4px; }
+.m5-schedule-calendar .m5-calendar-events { flex:1; min-height:0; overflow-y:auto; scrollbar-width:thin; overscroll-behavior:contain; }
+.m5-schedule-calendar .m5-calendar-event { margin:0 0 4px; padding:5px 7px; line-height:1.3; }
+.m5-schedule-calendar .m5-calendar-weekday { min-width:0; }
+@media(max-width:760px) { .m5-schedule-calendar { overflow-x:auto; } .m5-schedule-calendar .m5-calendar-grid { min-width:670px; } .m5-schedule-calendar .m5-calendar-day,.m5-schedule-calendar .m5-calendar-empty { height:110px; } }
+/* Program Head: compact, scannable consolidated teaching demonstration */
+.m5-consolidated-results { margin:18px 0; }
+.m5-consolidated-summary { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:14px 16px; border:1px solid #bfdbfe; border-radius:10px; background:#eff6ff; color:#334155; margin:14px 0 20px; }
+.m5-consolidated-summary strong { color:#1d4ed8; font-size:1.2rem; white-space:nowrap; }
+.m5-consolidated-heading { margin:18px 0 12px; font-size:.96rem; color:#172b4d; }
+.m5-consolidated-grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+.m5-consolidated-criterion { min-width:0; margin:0; padding:12px 14px; display:flex; flex-direction:column; gap:7px; }
+.m5-consolidated-criterion .m5-info-label { overflow-wrap:anywhere; line-height:1.35; }
+.m5-consolidated-criterion .m5-info-value { font-size:.96rem; }
+.m5-consolidated-evaluator { margin-bottom:10px; overflow-wrap:anywhere; }
+.m5-consolidated-note { font-size:.82rem; line-height:1.5; color:#64748b; margin:12px 0 0; }
+@media(max-width:700px) { .m5-consolidated-grid { grid-template-columns:1fr; } .m5-consolidated-summary { align-items:flex-start; flex-direction:column; } }
+
+/* Interview workspace: avoid an empty half-page beside long evaluation forms. */
+.m5-interview-workspace { display:grid; grid-template-columns:minmax(0,1fr); gap:20px; align-items:start; }
+.m5-interview-workspace > .m5-card { min-width:0; width:100%; }
+.m5-interview-workspace .m5-consolidated-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+.m5-interview-workspace .m5-timeline { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:12px; padding-left:0; }
+.m5-interview-workspace .m5-timeline-item { margin:0; min-width:0; overflow-wrap:anywhere; }
+.m5-interview-workspace .m5-tl-header { flex-wrap:wrap; gap:6px; }
+.m5-interview-workspace .m5-tl-date { white-space:normal; }
+@media(max-width:800px) { .m5-interview-workspace .m5-timeline, .m5-interview-workspace .m5-consolidated-grid { grid-template-columns:1fr; } }
+
+/* Interview assessment beside consolidated results; history spans full width. */
+.m5-interview-workspace { grid-template-columns:minmax(0,1.12fr) minmax(0,1fr); align-items:start; }
+.m5-interview-workspace > .m5-card { min-width:0; }
+.m5-interview-workspace > .m5-interview-history { grid-column:1 / -1; }
+.m5-interview-action-panel .m5-interviewer-assignment { margin-bottom:20px; }
+.m5-interview-action-panel .m5-form-group { min-width:0; }
+.m5-interview-action-panel .m5-input { width:100%; max-width:100%; box-sizing:border-box; }
+@media(max-width:1100px) { .m5-interview-workspace { grid-template-columns:minmax(0,1fr); } .m5-interview-workspace > .m5-interview-history { grid-column:auto; } }
+
+/* Exception and evaluator panels: scoped spacing, without altering form behavior. */
+.m5-page-wrapper :is(.m5-bypass-panel, .m5-evaluator-panel) > summary {
+    cursor: pointer;
+    line-height: 1.5;
+}
+.m5-page-wrapper :is(.m5-bypass-panel, .m5-evaluator-panel) > .m5-panel-intro {
+    margin: 10px 0 0;
+    line-height: 1.6;
+    color: var(--text-muted, #64748b);
+}
+.m5-page-wrapper :is(.m5-bypass-panel, .m5-evaluator-panel) > .m5-form {
+    margin-top: 20px;
+    display: grid;
+    gap: 18px;
+}
+.m5-page-wrapper :is(.m5-bypass-panel, .m5-evaluator-panel) > .m5-form > .m5-form-group,
+.m5-page-wrapper :is(.m5-bypass-panel, .m5-evaluator-panel) > .m5-form > .m5-actions {
+    margin: 0;
+}
+.m5-page-wrapper :is(.m5-bypass-panel, .m5-evaluator-panel) > .m5-form > .m5-actions {
+    padding-top: 16px;
+    border-top: 1px solid var(--border-subtle, #e2e8f0);
+}
+.m5-bypass-confirm {
+    display: flex;
+    align-items: flex-start;
+    gap: 9px;
+    line-height: 1.5;
+}
+.m5-bypass-confirm input[type="checkbox"] { flex: 0 0 auto; margin: 4px 0 0; }
+.m5-evaluator-choices {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 12px;
+}
+.m5-page-wrapper .m5-evaluator-choice { padding: 0; min-width: 0; }
+.m5-evaluator-choice > label {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px 14px;
+    min-height: 48px;
+    line-height: 1.45;
+    overflow-wrap: anywhere;
+    cursor: pointer;
+}
+.m5-evaluator-choice input[type="checkbox"] { flex: 0 0 auto; margin: 0; accent-color: var(--brand-primary, #1d4ed8); }
+.m5-evaluator-choice:has(input:checked) { border-color: var(--brand-primary-border, #bfdbfe); background: var(--brand-primary-light, #eff6ff); }
+.m5-evaluator-choice:has(input:disabled) > label { cursor: default; }
+@media (max-width: 900px) {
+    .m5-evaluator-choices { grid-template-columns: minmax(0, 1fr); }
+}

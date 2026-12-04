@@ -1,0 +1,10 @@
+.hr-exam-reschedule{margin:1.15rem 0 1.4rem;padding:1rem 1.2rem;border:1px solid #d9e4f2;border-radius:12px;background:#f8fbff}
+.hr-exam-reschedule h4{margin:0 0 .6rem;color:#172b4e;font-size:1rem}
+.hr-exam-reschedule-note{color:#54657e;font-size:.87rem;line-height:1.5;margin:.5rem 0 .85rem}
+.hr-exam-reschedule-form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1rem;row-gap:.4rem}
+.hr-exam-reschedule-form .m5-form-group:nth-of-type(3){grid-column:1/-1}
+.hr-exam-reschedule-form button{justify-self:start;grid-column:1/-1}
+@media(max-width:680px){.hr-exam-reschedule-form{grid-template-columns:minmax(0,1fr)}.hr-exam-reschedule-form .m5-form-group:nth-of-type(3){grid-column:auto}}
+.fhs-itinerary-legacy{margin:14px 0;padding:12px 14px;background:#f8faff;border-radius:10px}
+.fhs-itinerary-legacy .hr-exam-reschedule-form{max-width:760px;align-items:start}
+.fhs-itinerary-legacy .hr-exam-reschedule-form button{justify-self:end}

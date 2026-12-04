@@ -1,0 +1,6 @@
+Options -Indexes
+
+# Never serve environment files or browser-accessible maintenance/debug utilities.
+<FilesMatch "^(\.env(?:\.example)?|reset_admin\.php|check_gemini\.php)$">
+    Require all denied
+</FilesMatch>

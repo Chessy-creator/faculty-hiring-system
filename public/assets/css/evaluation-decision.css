@@ -1,0 +1,17 @@
+/* Shared evaluation decision panel — scoped to rubric submission forms. */
+.fhs-evaluation-decision { margin-top:18px; padding:16px; border:1px solid #dce5f1; border-radius:10px; background:#f6f8fb; min-width:0; }
+.fhs-evaluation-decision h4 { margin:0 0 16px; color:#172b4e; font-size:.95rem; font-weight:700; }
+.m5-page-wrapper .fhs-evaluation-decision .m5-form-group { margin-bottom:14px; }
+.fhs-evaluation-decision .fhs-evaluation-decision-choice { width:100%; max-width:560px; }
+.m5-page-wrapper .fhs-evaluation-decision textarea.m5-input { min-height:76px; resize:vertical; }
+.fhs-evaluation-decision-footer { border-top:1px solid #dce5f1; padding-top:14px; display:flex; flex-wrap:wrap; align-items:center; justify-content:flex-end; gap:12px 24px; }
+.fhs-evaluation-decision-outcomes { flex:1 1 300px; min-width:0; font-size:.82rem; color:#43556d; line-height:1.5; }
+.fhs-evaluation-decision-outcomes p { margin:0 0 4px; }
+.fhs-evaluation-decision-outcomes p:last-child { margin-bottom:0; }
+.fhs-evaluation-decision-footer .m5-btn { min-height:42px; white-space:normal; text-align:center; margin-left:auto; }
+@media(max-width:680px) { .fhs-evaluation-decision { padding:12px; } .fhs-evaluation-decision-footer .m5-btn { width:100%; margin-left:0; } }
+
+.fhs-evaluation-decision { box-sizing:border-box; }
+.fhs-evaluation-decision .m5-input { width:100%; }
+.fhs-evaluation-decision-footer .m5-btn { max-width:100%; }
+@media(max-width:680px) { .fhs-evaluation-decision-outcomes { flex-basis:100%; } }

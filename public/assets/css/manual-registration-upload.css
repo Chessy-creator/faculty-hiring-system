@@ -1,0 +1,30 @@
+.manual-upload .web-app-upload-status{color:#365b92;font-size:12px;margin:10px 0;min-height:1em}
+.manual-upload .web-app-dropzone{box-sizing:border-box;position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;text-align:center;border:2px dashed #aac3e7;border-radius:13px;background:#f8fbff;min-height:166px;padding:22px 18px;cursor:pointer;color:#344054;transition:background .15s ease,border-color .15s ease}
+.manual-upload .web-app-dropzone:hover,.manual-upload .web-app-dropzone.is-dragging,.manual-upload .web-app-dropzone:focus-within{border-color:#1b4c97;background:#edf5ff}
+.manual-upload .web-app-dropzone .web-app-dropzone-icon{display:grid;place-items:center;width:35px;height:35px;border-radius:10px;background:#e2edff;color:#1b4c97;font-size:26px;line-height:1}
+.manual-upload .web-app-dropzone>strong{font-size:15px;color:#253c68}
+.manual-upload .web-app-dropzone .web-app-browse-text{color:#1b4c97;text-decoration:underline;font-weight:700}
+.manual-upload .web-app-dropzone>small{color:#667085;font-size:12px}
+.manual-upload .web-app-selected-files{margin:13px 0 4px;display:grid;gap:7px}
+.manual-upload .web-app-file-empty{margin:0;color:#667085;font-size:12px}
+.manual-upload .web-app-file-count{font-size:12px;font-weight:700;color:#345782;margin:0 0 2px}
+.manual-upload .web-app-selected-file{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:10px 13px;background:#fff;border:1px solid #dbe3ef;border-radius:9px;min-width:0}
+.manual-upload .web-app-selected-file.is-invalid{border-color:#efb4b4;background:#fff8f8}
+.manual-upload .web-app-selected-file-details{min-width:0}
+.manual-upload .web-app-selected-file-details strong{display:block;overflow-wrap:anywhere;font-size:12px;color:#344054}
+.manual-upload .web-app-selected-file-details small{display:block;color:#667085;margin-top:2px}
+.manual-upload .web-app-document-type-label{display:flex;flex-direction:column;gap:4px;min-width:180px;color:#344054;font-size:12px;font-weight:600}
+.manual-upload .web-app-document-type-label select{box-sizing:border-box;max-width:100%;min-width:180px;border:1px solid #c9d5e7;border-radius:7px;padding:7px 29px 7px 9px;background-color:#fff;color:#1c3864;font:inherit;font-size:12px}
+.manual-upload .web-app-selected-file.is-unclassified{border-color:#e8c987;background:#fffdf6}
+.manual-upload .web-app-file-actions{display:flex;align-items:flex-end;justify-content:flex-end;gap:9px;flex-wrap:wrap;flex-shrink:0}
+.manual-upload .web-app-remove-file{font:inherit;font-size:12px;font-weight:700;color:#a23838;background:#fff;border:1px solid #eccaca;border-radius:7px;padding:7px 11px;cursor:pointer;flex-shrink:0}
+.manual-upload .web-app-remove-file:hover{background:#fff1f1}
+.manual-upload .web-app-upload-status.is-error{color:#ae3434;font-weight:700}
+/* Match the public uploader while retaining the internal form's layout. */
+.manual-upload .web-app-dropzone input[type=file]{position:absolute;overflow:hidden;clip-path:inset(50%);width:1px;height:1px;min-height:0;padding:0;border:0;opacity:0}
+.manual-upload .web-app-document-type-label select{width:100%;min-height:36px}
+.manual-upload .web-app-file-actions{max-width:100%}
+.manual-upload .web-app-dropzone{margin-top:10px}
+.manual-upload .web-app-upload-status{margin:8px 0 0}
+.manual-upload [hidden]{display:none!important}
+@media(max-width:620px){.manual-upload .web-app-selected-file{align-items:flex-start;flex-direction:column}.manual-upload .web-app-file-actions{width:100%;justify-content:space-between}.manual-upload .web-app-document-type-label{flex:1;min-width:0}.manual-upload .web-app-document-type-label select{min-width:0;width:100%}}

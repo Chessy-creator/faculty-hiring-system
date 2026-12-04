@@ -1,0 +1,150 @@
+/* Application-wide typography system.
+   Keep type hierarchy consistent while allowing each component to retain its role.
+   Loaded after module styles so typography remains predictable across the system. */
+:root {
+    --font-size-body: 14px;
+    --font-size-small: 12px;
+    --font-size-label: 13px;
+    --font-size-table: 13px;
+    --font-size-page-title: clamp(1.5rem, 1.7vw, 1.7rem);
+    --font-size-section-title: 1.25rem;
+    --font-size-subsection-title: 1.1rem;
+    --font-size-control: 0.875rem;
+    --font-weight-regular: 400;
+    --font-weight-medium: 500;
+    --font-weight-semibold: 600;
+    --font-weight-bold: 700;
+}
+
+html,
+body.app-body {
+    font-family: var(--font-sans, 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif);
+    font-size: var(--font-size-body);
+    line-height: 1.5;
+}
+
+/* Shared heading hierarchy: page title > section title > subsection title. */
+h1,
+.content-header h1 {
+    font-size: var(--font-size-page-title);
+    font-weight: var(--font-weight-bold);
+    line-height: 1.25;
+    letter-spacing: -0.025em;
+}
+
+h2,
+.section-toolbar h2,
+.card-header h2,
+.card-title {
+    font-size: var(--font-size-section-title);
+    font-weight: var(--font-weight-bold);
+    line-height: 1.35;
+    letter-spacing: -0.018em;
+}
+
+h3 {
+    font-size: var(--font-size-subsection-title);
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.4;
+    letter-spacing: -0.01em;
+}
+
+h4 {
+    font-size: 1rem;
+    font-weight: var(--font-weight-semibold);
+    line-height: 1.4;
+    letter-spacing: 0;
+}
+
+/* Keep navigation compact and consistent without shrinking labels that wrap. */
+.app-sidebar .nav-item,
+.app-sidebar .sidebar-logout-btn {
+    font-size: 13px;
+    line-height: 1.4;
+    font-weight: var(--font-weight-semibold);
+}
+
+.app-sidebar .nav-category {
+    font-size: 10px;
+    line-height: 1.4;
+    font-weight: var(--font-weight-bold);
+}
+
+.breadcrumb-wrap,
+.app-navbar .search-pill-input,
+.account-link,
+.user-role-label {
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+/* Tables remain information-dense, but ordinary text stays comfortably readable. */
+table,
+.table,
+.table-responsive,
+.table-wrapper {
+    font-size: var(--font-size-table);
+    line-height: 1.45;
+}
+
+thead th {
+    font-size: 11px;
+    font-weight: var(--font-weight-bold);
+    line-height: 1.4;
+}
+
+tbody td {
+    font-size: var(--font-size-table);
+    line-height: 1.5;
+}
+
+/* Forms and controls use a common readable baseline. */
+label,
+.form-label,
+.form-group label {
+    font-size: var(--font-size-label);
+    line-height: 1.45;
+    font-weight: var(--font-weight-medium);
+}
+
+input,
+select,
+textarea,
+.form-control {
+    font-family: inherit;
+    font-size: var(--font-size-control);
+    line-height: 1.45;
+}
+
+button,
+.btn,
+.m8-btn,
+.m8-btn-sm,
+.m5-btn,
+.m6-btn {
+    font-family: inherit;
+    line-height: 1.4;
+}
+
+/* Secondary information should be smaller than body copy, never microscopic. */
+small,
+.small,
+.form-text,
+.help-text,
+.field-hint,
+.text-muted.small {
+    font-size: var(--font-size-small);
+    line-height: 1.45;
+}
+
+.notification-message { font-size: 12px; line-height: 1.45; }
+.notification-date { font-size: 12px; line-height: 1.4; }
+.notification-title { font-size: 13px; line-height: 1.4; }
+.app-footer { font-size: 12px; line-height: 1.45; }
+
+@media (max-width: 640px) {
+    :root { --font-size-body: 14px; }
+    h1, .content-header h1 { font-size: 1.45rem; }
+    h2, .section-toolbar h2, .card-header h2, .card-title { font-size: 1.15rem; }
+    thead th { font-size: 10.5px; }
+}

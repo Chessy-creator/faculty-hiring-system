@@ -1,0 +1,104 @@
+/* Shared presentation for all five recruitment stages and read-only itineraries. */
+.fhs-itinerary-panel { min-width:0; }
+.virtual-arrangement { margin-block:0 1rem; }
+.fhs-itinerary-panel .m5-card-header { margin-bottom:14px; padding-bottom:12px; }
+.fhs-itinerary-panel .m5-card-title { font-size:1rem; }
+.m5-page-wrapper .fhs-itinerary-embedded { margin:18px 0; padding:0; border:0; border-radius:0; box-shadow:none; background:transparent; }
+.fhs-itinerary-embedded > .m5-card-header { display:none; } /* The outer itinerary already supplies the heading. */
+.fhs-itinerary-heading { margin:0 0 10px; font-size:.9rem; font-weight:700; color:#172b4e; }
+.fhs-itinerary-note { color:#54657e; font-size:.84rem; line-height:1.55; margin:10px 0; }
+.fhs-itinerary-current { background:#f6f9fe; border:1px solid #dbe5f4; border-radius:10px; padding:0 13px; }
+.fhs-itinerary-appointment { display:grid; grid-template-columns:38px minmax(0,1fr) minmax(100px,auto) minmax(80px,auto); align-items:center; gap:12px; min-width:0; padding:12px 0; font-size:.88rem; color:#172b4e; }
+.fhs-itinerary-calendar { width:38px; height:38px; display:grid; place-items:center; background:#eaf1fd; color:#2857b5; border-radius:9px; }
+.fhs-itinerary-calendar svg { width:20px; height:20px; }
+.fhs-itinerary-identity,.fhs-itinerary-when { display:flex; flex-direction:column; gap:3px; min-width:0; overflow-wrap:anywhere; }
+.fhs-itinerary-when { text-align:right; }
+.fhs-itinerary-meta { font-size:.79rem; font-weight:400; color:#52647d; line-height:1.45; overflow-wrap:anywhere; }
+.fhs-itinerary-link { font-size:.8rem; overflow-wrap:anywhere; }
+.fhs-itinerary-state { justify-self:end; display:inline-flex; width:max-content; max-width:100%; align-items:center; padding:4px 9px; border:1px solid #d9e1eb; border-radius:999px; color:#43556d; background:#f3f6fa; font-size:.74rem; font-weight:600; line-height:1.35; overflow-wrap:anywhere; }
+.fhs-itinerary-state--scheduled { background:#eaf2ff; border-color:#cadcfb; color:#2354a7; }
+.fhs-itinerary-state--completed { background:#edf8f2; border-color:#c9e5d6; color:#166644; }
+.fhs-itinerary-state--cancelled { background:#f2f4f7; color:#596579; }
+.fhs-itinerary-state--pending { background:#fffaed; border-color:#f0dfb4; color:#795a17; }
+.fhs-itinerary-intro { display:flex; flex-wrap:wrap; gap:12px 30px; padding:12px 14px; background:#f6f8fb; border:1px solid #e1e7ef; border-radius:9px; }
+.fhs-itinerary-intro > div { display:flex; flex-direction:column; gap:4px; min-width:0; font-size:.88rem; overflow-wrap:anywhere; }
+.m5-page-wrapper .fhs-itinerary-panel .fhs-itinerary-form { margin-top:16px; padding:0; }
+.m5-page-wrapper .fhs-itinerary-panel .fhs-itinerary-form .m5-form-group { margin-bottom:12px; min-width:0; }
+.fhs-itinerary-form .fhs-schedule-picker { max-width:440px; margin-top:4px; }
+.fhs-itinerary-form input[type=datetime-local]:not(.fhs-schedule-original) { max-width:440px; }
+.m5-page-wrapper .fhs-itinerary-panel .fhs-itinerary-form textarea.m5-input { min-height:68px; height:68px; resize:vertical; }
+.fhs-itinerary-form > .m5-form-group { max-width:740px; }
+.fhs-itinerary-actions { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px 20px; margin-top:14px; padding-top:12px; border-top:1px solid #e7edf5; }
+.fhs-itinerary-actions .fhs-itinerary-note { flex:1 1 260px; max-width:600px; margin:0; }
+.fhs-itinerary-actions .m5-btn { margin-left:auto; min-height:38px; white-space:normal; text-align:center; }
+.fhs-itinerary-notice { margin-top:12px; padding:12px 14px; border:1px solid #dbe5f4; border-radius:9px; background:#f8faff; }
+.fhs-itinerary-notice-title { display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; font-size:.86rem; }
+.fhs-itinerary-notice p,.fhs-itinerary-list-notice p,.fhs-itinerary-history-item p { margin:6px 0 0; font-size:.82rem; line-height:1.5; color:#43556d; overflow-wrap:anywhere; }
+.fhs-itinerary-notice .fhs-itinerary-form,.fhs-itinerary-list-notice .fhs-itinerary-form { margin-top:8px!important; }
+.fhs-itinerary-panel .fhs-itinerary-warning { color:#795a17; }
+.fhs-itinerary-remaining { margin-top:16px; }
+.fhs-itinerary-list { min-width:0; }
+.fhs-itinerary-list > .fhs-itinerary-appointment + .fhs-itinerary-appointment,.fhs-itinerary-list-item + .fhs-itinerary-list-item,.fhs-itinerary-history-item + .fhs-itinerary-history-item { border-top:1px solid #e7edf5; }
+.fhs-itinerary-list-notice { margin:0 0 12px 50px; padding:8px 12px; border-left:2px solid #d5e2f7; background:#f8fafd; }
+.fhs-itinerary-history { margin-top:16px; border:1px solid #dce4ee; border-radius:9px; padding:10px 14px; }
+.fhs-itinerary-history > summary { cursor:pointer; font-size:.87rem; font-weight:600; color:#172b4e; }
+.fhs-itinerary-history > summary .fhs-itinerary-meta { margin-left:8px; }
+.fhs-itinerary-history-item { padding:12px 0; }
+.virtual-arrangement-locked .m5-input:disabled { background:#f1f5f9; color:#64748b; cursor:not-allowed; opacity:.75; }
+.virtual-arrangement-locked .m5-btn:disabled,.virtual-arrangement-locked .m5-btn:disabled:hover { background:#e2e8f0; color:#64748b!important; border-color:#cbd5e1; box-shadow:none; cursor:not-allowed; opacity:.8; }
+@media (max-width:680px) {
+ .fhs-itinerary-appointment { grid-template-columns:32px minmax(0,1fr) minmax(80px,auto); gap:7px 10px; }
+ .fhs-itinerary-calendar { width:32px; height:32px; grid-row:span 2; }
+ .fhs-itinerary-when { grid-column:2; text-align:left; }
+ .fhs-itinerary-state { grid-column:3; grid-row:1 / span 2; align-self:center; }
+ .fhs-itinerary-actions .m5-btn { width:100%; margin-left:0; }
+ .fhs-itinerary-list-notice { margin-left:0; }
+}
+@media (max-width:370px) {
+ .fhs-itinerary-appointment { grid-template-columns:28px minmax(0,1fr); }
+ .fhs-itinerary-state { grid-row:auto; grid-column:2; justify-self:start; }
+ .fhs-itinerary-calendar { width:28px; height:28px; }
+}
+/* Wide workspaces use the date/time and reason side by side; mobile retains the same order. */
+@media (min-width:1150px) {
+ .fhs-itinerary-edit { display:grid; grid-template-columns:minmax(0,440px) minmax(0,1fr); column-gap:24px; align-items:start; }
+ .fhs-itinerary-edit > .fhs-itinerary-heading,.fhs-itinerary-edit > .fhs-itinerary-actions { grid-column:1/-1; }
+ .fhs-itinerary-edit > .m5-form-group { width:100%; max-width:none; }
+ .m5-page-wrapper .fhs-itinerary-panel .fhs-itinerary-edit .m5-form-group { margin-bottom:0; }
+}
+
+/* Review all appointments first; keep the editable action area separate. */
+.fhs-itinerary-reschedule-box {
+ margin-top:20px; padding:16px; border:1px solid #dce5f1;
+ border-radius:10px; background:#f8fafd; min-width:0;
+}
+.m5-page-wrapper .fhs-itinerary-reschedule-box > .fhs-itinerary-edit {
+ margin-top:0; padding:0;
+}
+.fhs-itinerary-reschedule-box > .fhs-itinerary-note:first-child { margin-top:0; }
+.fhs-itinerary-reschedule-box .fhs-itinerary-edit > .fhs-itinerary-heading { margin-bottom:4px; }
+.fhs-itinerary-edit .m5-label,
+.fhs-itinerary-edit .fhs-schedule-field {
+ font-size:.81rem; font-weight:600; text-transform:none; letter-spacing:0; color:#42526b;
+ line-height:1.4;
+}
+.fhs-itinerary-edit .m5-label { margin-bottom:5px; }
+.fhs-itinerary-edit .fhs-schedule-picker { margin-top:0; }
+/* The enhanced picker supplies its own Date and Start time labels.
+   Preserve the native date/time label for browsers without enhancement. */
+.fhs-itinerary-edit .m5-form-group:has(> .fhs-schedule-picker) > .m5-label {
+ position:absolute; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden;
+ clip:rect(0,0,0,0); white-space:nowrap; border:0;
+}
+.fhs-itinerary-edit .fhs-schedule-field input { min-height:44px; }
+.m5-page-wrapper .fhs-itinerary-reschedule-box .fhs-itinerary-edit textarea.m5-input {
+ min-height:68px; height:68px; background:#fff;
+}
+.m5-page-wrapper .fhs-itinerary-reschedule-box .virtual-arrangement-locked textarea.m5-input:disabled { background:#f1f5f9; }
+@media (min-width:1150px) {
+ .fhs-itinerary-edit { row-gap:10px; }
+ .fhs-itinerary-edit .fhs-itinerary-actions { margin-top:0; }
+}
+@media (max-width:680px) {
+ .fhs-itinerary-reschedule-box { padding:12px; }
+}

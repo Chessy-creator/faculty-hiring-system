@@ -1,0 +1,19 @@
+/* Targeted Microsoft account management styling */
+.account-intro { margin-bottom: 1.25rem; padding: 1rem 1.25rem; }
+.account-intro p, .account-note { margin: 0; line-height: 1.6; }
+.account-form-card { max-width: 880px; }
+.account-note { margin-bottom: 1.5rem; color: var(--text-secondary, #596579); }
+.account-form-card .form-group small { display: block; margin-top: .4rem; color: var(--text-secondary, #596579); line-height: 1.45; }
+.account-link-state { margin: 0 0 1.25rem; }
+.account-pending { background: #fff4d6; color: #8a5b05; }
+.account-enrollment { display: flex; align-items: flex-start; gap: .75rem; padding: 1rem; border: 1px solid #d5dce6; border-radius: .5rem; margin: 1rem 0; cursor: pointer; }
+.account-enrollment input { margin-top: .25rem; }
+.account-enrollment span { display: flex; flex-direction: column; gap: .3rem; }
+.account-enrollment small { line-height: 1.45; color: var(--text-secondary, #596579); }
+
+.account-approval { margin: 1.25rem 0 1.75rem; padding: 1.1rem; border: 1px solid #d5dce6; border-radius: .5rem; }
+.account-approval h3 { margin-top: 0; }
+.account-approval code { overflow-wrap: anywhere; }
+.account-approval-warning { color: #8a4c00; line-height: 1.5; }
+.account-approval-confirm { display: flex; gap: .6rem; align-items: flex-start; margin: 1rem 0; }
+.account-reject-form { margin-top: .75rem; }

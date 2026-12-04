@@ -1,0 +1,348 @@
+/* public/assets/css/global.css - Unified Design System inspired by Sample UI */
+:root {
+    /* Color Palette */
+    --brand-primary: #1d4ed8;       /* Royal Blue */
+    --brand-primary-hover: #1e40af;
+    --brand-primary-light: #eff6ff;
+    --brand-primary-border: #bfdbfe;
+    --brand-accent: #2563eb;
+
+    /* Dark Navy Palette (Sidebar, Auth background) */
+    --navy-950: #090e1a;
+    --navy-900: #0f172a;           /* Dark Slate Navy */
+    --navy-850: #131d35;
+    --navy-800: #172554;           /* Royal Indigo Navy */
+    --navy-700: #1e293b;
+    --navy-600: #334155;
+    --navy-sidebar-text: #cbd5e1;
+    --navy-sidebar-muted: #64748b;
+    --navy-sidebar-active-bg: rgba(255, 255, 255, 0.08);
+    --navy-sidebar-hover-bg: rgba(255, 255, 255, 0.05);
+
+    /* Backgrounds & Canvas */
+    --canvas-bg: #f8fafc;          /* Light Slate Canvas */
+    --surface-card: #ffffff;
+    --surface-card-hover: #fcfdfe;
+    --surface-subtle: #f1f5f9;
+
+    /* Borders */
+    --border-subtle: #e2e8f0;
+    --border-medium: #cbd5e1;
+    --border-strong: #94a3b8;
+
+    /* Typography */
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    --text-heading: #0f172a;
+    --text-body: #334155;
+    --text-muted: #64748b;
+    --text-subtle: #94a3b8;
+
+    /* Status Colors */
+    --status-success-bg: #ecfdf5;
+    --status-success-text: #047857;
+    --status-success-border: #a7f3d0;
+
+    --status-warning-bg: #fffbeb;
+    --status-warning-text: #b45309;
+    --status-warning-border: #fde68a;
+
+    --status-danger-bg: #fef2f2;
+    --status-danger-text: #b91c1c;
+    --status-danger-border: #fecaca;
+
+    --status-info-bg: #eff6ff;
+    --status-info-text: #1d4ed8;
+    --status-info-border: #bfdbfe;
+
+    --status-purple-bg: #f5f3ff;
+    --status-purple-text: #6d28d9;
+    --status-purple-border: #ddd6fe;
+
+    /* Radii & Elevations */
+    --radius-xs: 4px;
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+    --radius-xl: 18px;
+    --radius-full: 9999px;
+
+    --shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+    --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+    --shadow-md: 0 4px 6px -1px rgba(15, 23, 42, 0.07), 0 2px 4px -2px rgba(15, 23, 42, 0.05);
+    --shadow-lg: 0 10px 15px -3px rgba(15, 23, 42, 0.08), 0 4px 6px -4px rgba(15, 23, 42, 0.04);
+    --shadow-card: 0 1px 3px rgba(0, 0, 0, 0.04), 0 6px 16px rgba(15, 23, 42, 0.02);
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    background-color: var(--canvas-bg);
+    color: var(--text-body);
+    font-family: var(--font-sans);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+body.app-body {
+    background-color: var(--canvas-bg);
+    color: var(--text-body);
+    font-family: var(--font-sans);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Master 2-Column App Grid Layout */
+.app-layout {
+    display: grid;
+    grid-template-columns: 260px minmax(0, 1fr);
+    grid-template-rows: 64px minmax(calc(100vh - 120px), 1fr) auto;
+    grid-template-areas:
+        "sidebar topbar"
+        "sidebar content"
+        "sidebar footer";
+    min-height: 100vh;
+    width: 100%;
+    background-color: var(--canvas-bg);
+}
+
+/* Top Navbar */
+.app-navbar {
+    grid-area: topbar;
+    background-color: #ffffff;
+    border-bottom: 1px solid var(--border-subtle);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 28px;
+    height: 64px;
+    position: sticky;
+    top: 0;
+    z-index: 40;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+
+/* Sidebar */
+.app-sidebar {
+    grid-area: sidebar;
+    background: linear-gradient(180deg, #111c38 0%, #0d152a 100%);
+    border-right: 1px solid rgba(255, 255, 255, 0.06);
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    overflow-y: auto;
+    color: var(--navy-sidebar-text);
+}
+
+/* Main Content Area */
+.app-content,
+.main-content,
+.app-layout .m8-main-content {
+    grid-area: content;
+    padding: 28px 32px;
+    background-color: var(--canvas-bg);
+    min-width: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* Module 8 nested container fix for 2-column CSS Grid */
+.app-layout > .m8-layout {
+    display: contents;
+}
+
+.container-fluid {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+/* App Footer */
+.app-footer {
+    grid-area: footer;
+    background-color: #ffffff;
+    border-top: 1px solid var(--border-subtle);
+    padding: 16px 32px;
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--text-muted);
+}
+
+/* Headings & Text */
+h1, h2, h3, h4, h5, h6 {
+    color: var(--text-heading);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.25;
+}
+
+h1 { font-size: 1.65rem; }
+h2 { font-size: 1.4rem; }
+h3 { font-size: 1.18rem; }
+h4 { font-size: 1.05rem; }
+
+p {
+    margin-bottom: 0.5rem;
+}
+
+p:last-child {
+    margin-bottom: 0;
+}
+
+.text-muted {
+    color: var(--text-muted) !important;
+}
+
+.text-center {
+    text-align: center !important;
+}
+
+.text-right {
+    text-align: right !important;
+}
+
+.fw-bold {
+    font-weight: 700 !important;
+}
+
+.fw-semibold {
+    font-weight: 600 !important;
+}
+
+/* Section Toolbar / Content Header */
+.content-header,
+.section-toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.content-header h1,
+.section-toolbar h2 {
+    margin-bottom: 4px;
+}
+
+.content-header p,
+.section-toolbar p {
+    color: var(--text-muted);
+    font-size: 0.88rem;
+}
+
+/* Breadcrumb styling */
+.breadcrumb-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.86rem;
+    color: var(--text-muted);
+    font-weight: 500;
+}
+
+.breadcrumb-wrap a {
+    color: var(--text-muted);
+    text-decoration: none;
+    transition: color 0.15s;
+}
+
+.breadcrumb-wrap a:hover {
+    color: var(--brand-primary);
+}
+
+.breadcrumb-wrap .separator {
+    color: #cbd5e1;
+    font-size: 0.8rem;
+}
+
+.breadcrumb-wrap .current {
+    color: var(--text-heading);
+    font-weight: 600;
+}
+
+/* Global Links */
+a {
+    color: var(--brand-primary);
+    text-decoration: none;
+    transition: color 0.15s;
+}
+
+a:hover {
+    color: var(--brand-primary-hover);
+}
+
+::selection {
+    background-color: #dbeafe;
+    color: #1e3a8a;
+}
+
+/* Utility Flex & Alignment */
+.d-flex { display: flex !important; }
+.align-items-center { align-items: center !important; }
+.align-items-end { align-items: flex-end !important; }
+.justify-content-between { justify-content: space-between !important; }
+.gap-1 { gap: 0.25rem !important; }
+.gap-2 { gap: 0.5rem !important; }
+.gap-3 { gap: 1rem !important; }
+.mb-1 { margin-bottom: 0.25rem !important; }
+.mb-2 { margin-bottom: 0.5rem !important; }
+.mb-3 { margin-bottom: 1rem !important; }
+.mb-4 { margin-bottom: 1.5rem !important; }
+
+/* Custom Scrollbar for sleek UI */
+::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+}
+::-webkit-scrollbar-track {
+    background: transparent;
+}
+::-webkit-scrollbar-thumb {
+    background: #cbd5e1;
+    border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #94a3b8;
+}
+
+/* Responsive adjustments */
+@media (max-width: 980px) {
+    .app-layout {
+        grid-template-columns: 1fr;
+        grid-template-rows: 64px auto 1fr auto;
+        grid-template-areas:
+            "topbar"
+            "sidebar"
+            "content"
+            "footer";
+    }
+
+    .app-sidebar {
+        height: auto;
+        position: relative;
+        border-right: none;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .app-content,
+    .main-content {
+        padding: 20px 16px;
+    }
+
+    .app-navbar {
+        padding: 0 16px;
+    }
+}
+
+/* Global visibility when a Developer temporarily suspends scheduled-time checks. */
+.workflow-testing-alert { display: inline-block; max-width: min(34vw, 360px); padding: 7px 10px; border: 1px solid #e8be71; border-radius: 8px; background: #fff5de; color: #845400; font-size: .75rem; font-weight: 700; line-height: 1.25; text-align: center; white-space: normal; }
+@media (max-width: 850px) { .workflow-testing-alert { max-width: 170px; font-size: .68rem; padding: 5px 7px; } }

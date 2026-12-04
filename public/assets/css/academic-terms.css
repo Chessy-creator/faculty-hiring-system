@@ -1,0 +1,14 @@
+/* Central academic calendar; reuse the existing module and workload styles. */
+.fhs-academic-terms .fhs-term-current-grid {
+    display:grid; grid-template-columns: 1.5fr 1fr 1fr; gap:.75rem;
+}
+.fhs-academic-terms .fhs-term-current-grid strong {font-size:1.1rem; overflow-wrap:anywhere;}
+.fhs-academic-terms .fhs-term-history-list {display:grid; gap:.75rem;}
+.fhs-academic-terms .fhs-term-history-item {border:1px solid #dbe3ed; border-radius:9px; padding:.9rem 1rem;}
+.fhs-academic-terms .fhs-term-history-heading {display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:.6rem;}
+.fhs-academic-terms .fhs-term-history-heading .m8-subtitle {margin:.25rem 0 0;}
+.fhs-academic-terms .fhs-term-statuses {display:flex; flex-wrap:wrap; gap:.35rem;}
+.fhs-academic-terms .fhs-term-history-item details {margin-top:.75rem;}
+@media (max-width: 700px) {
+    .fhs-academic-terms .fhs-term-current-grid {grid-template-columns:1fr;}
+}

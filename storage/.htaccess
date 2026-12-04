@@ -1,0 +1,8 @@
+# Private FHS application storage: documents, intake attachments, cache and MAQ.
+# Access files only through existing authenticated PHP endpoints.
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Deny from all
+</IfModule>

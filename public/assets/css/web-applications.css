@@ -1,0 +1,132 @@
+/* HR Online Applications - scoped to the existing authenticated layout. */
+.web-hr-screen{width:100%;max-width:none;padding:24px 28px 48px;color:#344054;font-family:Inter,system-ui,sans-serif;font-size:13px;line-height:1.55}
+.web-hr-screen *{box-sizing:border-box}.web-hr-heading{display:flex;justify-content:space-between;align-items:flex-start;gap:20px;flex-wrap:wrap;margin-bottom:20px}.web-hr-eyebrow{color:#42669a;font-size:11px;font-weight:800;letter-spacing:.1em}.web-hr-heading h1{font-size:25px;line-height:1.25;color:#253756;letter-spacing:-.02em;margin:5px 0 6px}.web-hr-heading p{margin:0;color:#667085;max-width:820px}.web-hr-header-links,.web-hr-action-bar{display:flex;gap:9px;flex-wrap:wrap}.web-hr-header-links{justify-content:flex-end;margin-top:10px}
+.web-hr-link{display:inline-flex;align-items:center;justify-content:center;gap:5px;font-size:12px;font-weight:700;text-decoration:none;background:#eef4ff;color:#245293;border:1px solid #cbd9ee;padding:8px 12px;border-radius:8px;white-space:normal}.web-hr-link:hover{background:#e2edff;text-decoration:underline}.web-hr-card{background:#fff;border:1px solid #e4e7ec;border-radius:12px;padding:19px 22px;margin-bottom:18px;min-width:0;box-shadow:0 3px 10px rgba(16,24,40,.03)}.web-hr-card h2{margin:0 0 8px;font-size:16px;color:#253756}.web-hr-card p{margin:5px 0 14px;color:#667085}.web-hr-card-top,.web-hr-banner{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.web-hr-card-top{margin-bottom:14px}.web-hr-card-top span{font-size:12px;color:#667085}
+.web-hr-table-wrap{width:100%;overflow:auto}.web-hr-table{width:100%;min-width:700px;border-collapse:collapse;text-align:left}.web-hr-table th{padding:10px 12px;background:#f8faff;border-bottom:1px solid #e4e7ec;font-size:11px;text-transform:uppercase;letter-spacing:.04em;color:#667085}.web-hr-table td{padding:13px 12px;border-bottom:1px solid #edf0f5;vertical-align:middle;overflow-wrap:anywhere}.web-hr-table small,.web-hr-doc-list small,.web-hr-qualification-list small{display:block;color:#667085;font-size:11px;margin-top:2px}.web-hr-table strong{display:block;font-size:12px;color:#263958}.web-hr-table tr:hover td{background:#fafcff}
+.web-hr-pill{display:inline-block;border-radius:99px;padding:5px 9px;background:#eef2f7;color:#4e5969;font-weight:700;font-size:11px;white-space:nowrap}.web-hr-ready{background:#e8f2ff;color:#265e9d}.web-hr-invited{background:#e6f7ed;color:#207b4b}.web-hr-reserved{background:#fff3d9;color:#9d690d}.web-hr-declined{background:#feeeee;color:#af4244}.web-hr-banner{border:1px solid #e1e9f5;background:#f5f8fe;border-radius:12px;padding:19px 22px;margin-bottom:16px}.web-hr-banner h2{font-size:21px;color:#253756;margin:6px 0}.web-hr-banner p{margin:0;color:#667085}.web-hr-back{color:#2b5d9c;text-decoration:none;font-weight:700}.web-hr-info,.web-hr-notice,.web-hr-error{padding:13px 16px;border:1px solid #c8daef;border-radius:9px;background:#f0f6fe;color:#335c8f;margin:0 0 16px}.web-hr-notice{background:#eaf8f0;color:#28634e;border-color:#bde4ce}.web-hr-error{background:#fff1f1;color:#a13736;border-color:#edc6c5}.web-hr-action-bar{margin:0 0 18px}
+.web-hr-section{border-top:1px solid #eaedf2;padding:14px 0}.web-hr-section:first-of-type{border-top:0}.web-hr-section summary{cursor:pointer;font-weight:750;color:#294c7c}.web-hr-fields{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px 22px;padding:15px 4px 5px}.web-hr-fields>div{min-width:0;overflow-wrap:anywhere}.web-hr-fields span{display:block;color:#667085;font-size:11px;margin-bottom:3px}.web-hr-fields strong{display:block;color:#273b5d;font-size:12px;font-weight:600}.web-hr-fields small{display:block;color:#9b621b;font-size:11px}
+.web-hr-doc-list,.web-hr-qualification-list{display:grid;gap:10px}.web-hr-doc-list>div{display:flex;align-items:center;justify-content:space-between;gap:20px;border:1px solid #edf0f5;border-radius:9px;padding:11px 13px}.web-hr-doc-list strong,.web-hr-qualification-list strong{font-size:12px;color:#253756;overflow-wrap:anywhere}.web-hr-doc-list a{flex-shrink:0;color:#2b5d9c;font-weight:700;text-decoration:underline}.web-hr-qualification-list{grid-template-columns:repeat(2,minmax(0,1fr))}.web-hr-qualification-list>div{min-width:0;border:1px solid #edf0f5;border-radius:9px;padding:12px}.web-hr-qualification-list span{display:block;color:#536579;font-size:12px;margin-top:3px}.web-hr-qualification-list p{margin:6px 0 0;font-size:12px}.web-hr-maq-summary{font-weight:750;color:#294c7c}.web-hr-maq-items{display:grid;gap:7px;margin-top:14px}.web-hr-maq-items>div{display:flex;justify-content:space-between;gap:12px;border-bottom:1px solid #edf0f5;padding:8px 0}
+.web-hr-decisions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;align-items:start}.web-hr-decision{border:1px solid #dfe6ef;border-radius:11px;padding:15px;min-width:0;transition:opacity .2s ease}.web-hr-decision.is-inactive{opacity:.42;pointer-events:none}.web-hr-decision h3{margin:0;color:#263958;font-size:14px}.web-hr-decision p{font-size:12px}.web-hr-decision form{display:grid;gap:12px}.web-hr-decision label{display:grid;gap:6px;font-size:12px;font-weight:650;color:#344054}.web-hr-decision input,.web-hr-decision textarea{font:inherit;border:1px solid #cfd8e4;border-radius:8px;padding:10px;min-width:0;width:100%;background:#fff;color:#263958}.web-hr-decision input:focus,.web-hr-decision textarea:focus{outline:2px solid #b8d4fa}.web-hr-template{font-size:11px!important;margin:0!important}.web-hr-primary,.web-hr-secondary,.web-hr-danger{font:inherit;border:1px solid transparent;border-radius:8px;padding:10px 14px;cursor:pointer;font-size:12px;font-weight:750}.web-hr-primary{background:#1b4c97;color:white}.web-hr-primary:hover{background:#153f7e}.web-hr-secondary{background:#f0f5ff;color:#285596;border-color:#baccdf}.web-hr-secondary:hover{background:#e2edff}.web-hr-danger{background:#fff2f0;color:#ac3e40;border-color:#e7b8b6}.web-hr-danger:hover{background:#ffe9e7}
+@media(max-width:1100px){.web-hr-decisions{grid-template-columns:1fr}.web-hr-fields{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:650px){.web-hr-screen{padding:14px 12px 30px}.web-hr-card,.web-hr-banner{padding:15px}.web-hr-heading h1{font-size:21px}.web-hr-qualification-list,.web-hr-fields{grid-template-columns:1fr}.web-hr-doc-list>div{align-items:flex-start;flex-direction:column;gap:7px}.web-hr-link{flex-grow:1}}
+
+.web-hr-activity-list{display:grid;gap:9px}.web-hr-activity-list>div{border-bottom:1px solid #edf0f5;padding:7px 0;display:grid;grid-template-columns:142px 190px minmax(0,1fr);align-items:start;gap:12px}.web-hr-activity-list span{color:#667085;font-size:11px}.web-hr-activity-list strong{font-size:12px;color:#294c7c}.web-hr-activity-list small{font-size:12px;color:#475467;overflow-wrap:anywhere}@media(max-width:700px){.web-hr-activity-list>div{grid-template-columns:1fr;gap:2px}}
+
+/* Match Applicant Intake's section-by-section HR review while keeping this page scoped. */
+.web-hr-banner{background:#fff;border:1px solid var(--border-subtle,#e4e7ec);box-shadow:var(--shadow-card,0 3px 10px rgba(16,24,40,.03));padding:20px 23px;margin-bottom:14px}
+.web-hr-banner-status{display:grid;justify-items:end;gap:7px;color:#667085;font-size:12px}
+.web-hr-review-nav{display:flex;gap:6px;overflow-x:auto;padding:7px;margin:0 0 18px;background:var(--surface-card,#fff);border:1px solid var(--border-subtle,#e4e7ec);border-radius:var(--radius-lg,12px);scrollbar-width:thin}
+.web-hr-review-tab{display:inline-flex;align-items:center;justify-content:center;flex:0 0 auto;min-height:38px;padding:9px 15px;border:0;border-radius:var(--button-radius,8px);color:var(--text-body,#344054);background:transparent;text-decoration:none;white-space:nowrap;font-size:var(--font-size-control,.875rem);font-weight:600;line-height:1.4}
+.web-hr-review-tab:hover{background:var(--brand-primary-light,#eef4ff);color:var(--brand-primary,#2355a3);text-decoration:none}
+.web-hr-review-tab[aria-selected="true"],.web-hr-review-tab[aria-selected="true"]:hover{background:var(--brand-primary,#2456b5);color:#fff}
+.web-hr-review-tab:focus-visible,.web-hr-continue:focus-visible{outline:3px solid #93c5fd;outline-offset:2px}
+.web-hr-review-content{min-width:0}
+.web-hr-review-panel{min-width:0}
+.web-hr-review-panel[hidden]{display:none!important}
+.web-hr-review-panel>.web-hr-card{margin-bottom:18px}
+.web-hr-overview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-top:16px}
+.web-hr-overview-grid>div{background:var(--surface-subtle,#f2f5f9);border:1px solid var(--border-subtle,#e4e7ec);border-radius:11px;padding:13px 15px;min-width:0;overflow-wrap:anywhere}
+.web-hr-overview-grid span{display:block;color:#667085;font-size:11px;margin-bottom:5px}
+.web-hr-overview-grid strong{display:block;color:#263958;font-size:12px;line-height:1.5}
+.web-hr-fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+.web-hr-panel-next{display:flex;justify-content:flex-end;align-items:center;margin:10px 0 24px;padding-right:2px}
+.web-hr-continue{background:var(--brand-primary-light,#eef4ff)}
+@media(max-width:960px){.web-hr-overview-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:650px){.web-hr-banner-status{justify-items:start}.web-hr-review-nav{margin-bottom:14px}.web-hr-review-tab{padding:9px 12px}.web-hr-overview-grid,.web-hr-fields{grid-template-columns:1fr}.web-hr-panel-next{justify-content:stretch}.web-hr-panel-next .web-hr-link{width:100%}}
+
+/* Online Applications reuses the existing Intake review primitives and their CSS.
+   Only source-specific read-only differences are styled here. */
+.web-hr-screen.intake-page{padding:0;font-family:inherit;font-size:inherit;line-height:inherit}
+.web-hr-screen .web-hr-heading h1{font-size:var(--font-size-page-title,1.7rem);color:var(--text-heading)}
+.web-hr-screen .web-hr-heading{margin-bottom:20px}
+.web-hr-screen .intake-applicant-banner{padding:22px 24px;margin-bottom:14px;align-items:center}
+.web-hr-screen .intake-applicant-banner h2{font-size:1.4rem}
+.web-hr-screen .intake-banner-status{display:grid;gap:7px;justify-items:end}
+.web-hr-screen .intake-status-pill{background:#eff6ff;color:#1d4ed8;border-color:#bfdbfe}
+.web-hr-screen .intake-review-nav{position:relative}
+.web-hr-screen .intake-review-tab{display:inline-flex;align-items:center;justify-content:center;text-decoration:none;line-height:1.4}
+.web-hr-screen .intake-review-tab:hover{text-decoration:none}
+.web-hr-screen .intake-review-panel{display:grid;gap:18px}
+.web-hr-screen .intake-review-panel[hidden]{display:none!important}
+.web-hr-screen .intake-review-panel>.intake-card{margin-bottom:0}
+.web-hr-screen .intake-card-header>.web-hr-link{align-self:center;flex-shrink:0}
+.web-hr-screen .web-hr-shortcuts .web-hr-action-bar{margin-top:6px}
+.web-hr-screen .web-hr-pis-group{padding:15px 0;border-top:1px solid var(--border-subtle,#e2e8f0)}
+.web-hr-screen .web-hr-pis-group:first-of-type{border-top:0;padding-top:0}
+.web-hr-screen .web-hr-pis-group summary{cursor:pointer;font-weight:700;color:var(--brand-primary,#2457c5);font-size:.93rem;margin-bottom:13px}
+.web-hr-screen .web-hr-pis-group:not([open]) summary{margin-bottom:0}
+.web-hr-screen .intake-pis-readonly strong{overflow-wrap:anywhere;white-space:pre-wrap}
+.web-hr-screen .web-hr-evidence-qualification{gap:12px}
+.web-hr-screen .web-hr-evidence-qualification[hidden]{display:none!important}
+.web-hr-screen .web-hr-evidence-qualification .intake-qualification-header{align-items:start}
+.web-hr-screen .web-hr-evidence-qualification .intake-readonly-item{min-width:0;overflow-wrap:anywhere}
+.web-hr-screen .web-hr-evidence-qualification .intake-readonly-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.web-hr-screen .web-hr-evidence-qualification .web-hr-wide-field{grid-column:1/-1}
+.web-hr-screen .intake-evidence-pane iframe{width:100%}
+.web-hr-screen .intake-evidence-count{margin:2px 0}
+.web-hr-screen .intake-document-details-row[hidden]{display:none!important}
+.web-hr-screen .intake-document-toggle{cursor:pointer}
+.web-hr-screen .web-hr-documents-table{overflow-x:auto;overflow-y:hidden}
+.web-hr-screen .web-hr-documents-table table{min-width:820px;table-layout:fixed}
+.web-hr-screen .web-hr-documents-table th:nth-child(1){width:31%}
+.web-hr-screen .web-hr-documents-table th:nth-child(2){width:12%}
+.web-hr-screen .web-hr-documents-table th:nth-child(3){width:11%}
+.web-hr-screen .web-hr-documents-table th:nth-child(4){width:27%}
+.web-hr-screen .web-hr-documents-table th:nth-child(5){width:19%}
+.web-hr-screen .web-hr-documents-table .intake-document-summary-row td{vertical-align:middle;padding:14px 14px}
+.web-hr-screen .web-hr-documents-table .intake-document-summary-row--expanded>td{background:var(--brand-primary-light,#eff6ff)!important;border-bottom-color:transparent}
+.web-hr-screen .web-hr-documents-table .intake-document-summary-badges{align-items:center}
+/* Action is a real TABLE CELL. Display:flex on the td itself breaks table alignment. */
+.web-hr-screen .web-hr-documents-table td.intake-document-links{display:table-cell;vertical-align:middle;white-space:normal;min-width:0}
+.web-hr-screen .web-hr-documents-table .web-hr-document-actions{display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:10px}
+.web-hr-screen .web-hr-documents-table .web-hr-document-actions a{display:inline-flex;align-items:center}
+.web-hr-screen .web-hr-documents-table .intake-document-details-row td{background:var(--surface-subtle,#f8fafc)!important;padding:16px 18px 20px;vertical-align:top}
+.web-hr-screen .web-hr-documents-table .intake-document-details-content{max-width:none}
+.web-hr-screen .web-hr-documents-table .intake-document-readonly-fields{max-width:none;grid-template-columns:repeat(2,minmax(180px,1fr));gap:16px 22px}
+.web-hr-screen .intake-decision-options.web-hr-decisions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.web-hr-screen .intake-decision-choice.web-hr-decision{background:var(--surface-subtle,#f8fafc);padding:19px;gap:12px}
+.web-hr-screen .intake-decision-choice.web-hr-decision h3{font-size:var(--font-size-subsection-title,1.1rem)}
+.web-hr-screen .intake-decision-choice.web-hr-decision p{font-size:.89rem;line-height:1.55}
+.web-hr-screen .intake-decision-choice.web-hr-decision.is-inactive{opacity:.48;filter:grayscale(.65);pointer-events:none}
+.web-hr-screen .intake-decision-choice.web-hr-decision button{min-height:42px}
+.web-hr-screen .intake-decision-choice.web-hr-decision .web-hr-primary{background:var(--brand-primary,#2457c5);border-color:var(--brand-primary,#2457c5);color:#fff}
+.web-hr-screen .intake-decision-choice.web-hr-decision .web-hr-secondary{background:#eff6ff;border-color:#bfdbfe;color:#1d4ed8}
+.web-hr-screen .intake-decision-choice.web-hr-decision .web-hr-danger{background:#fff2f0;border-color:#e7b8b6;color:#ac3e40}
+.web-hr-screen .intake-decision-choice.web-hr-decision .web-hr-secondary:hover{background:#dbeafe}
+.web-hr-screen .intake-decision-choice.web-hr-decision .web-hr-danger:hover{background:#ffe9e7}
+.web-hr-screen .intake-decision-choice.web-hr-decision form{display:grid;gap:12px}
+@media(max-width:1050px){.web-hr-screen .intake-decision-options.web-hr-decisions{grid-template-columns:1fr}}
+@media(max-width:1050px){.web-hr-screen .web-hr-documents-table table{min-width:760px}}
+@media(max-width:900px){.web-hr-screen .web-hr-evidence-qualification .intake-readonly-grid{grid-template-columns:1fr}}
+
+.web-hr-screen .intake-card-header>.web-hr-link{margin-left:auto}
+.web-hr-screen .web-hr-documents-table .intake-document-readonly-fields>div{min-width:0}
+@media(max-width:700px){.web-hr-screen .intake-applicant-banner{padding:16px}.web-hr-screen .intake-banner-status{justify-items:start}.web-hr-screen .intake-card-header>.web-hr-link{align-self:stretch;margin-left:0}.web-hr-screen .web-hr-documents-table .intake-document-readonly-fields{grid-template-columns:1fr}.web-hr-screen .web-hr-panel-next .web-hr-link{width:100%;justify-content:center}.web-hr-screen .web-hr-pis-group summary{margin-bottom:12px}}
+
+/* Use Applicant Intake's qualification fields and screening summary layout. */
+.web-hr-screen .web-hr-back{display:block;width:max-content;max-width:100%;margin-bottom:11px;font-weight:650}
+.web-hr-screen .intake-applicant-banner .intake-eyebrow{display:block;clear:both;margin:0 0 4px}
+.web-hr-screen .intake-evidence-layout{gap:18px}
+.web-hr-screen .intake-evidence-qualifications{padding:0 13px 6px 3px;scrollbar-gutter:stable}
+.web-hr-screen .web-hr-confirmation-note{padding:11px 13px;gap:3px;margin-bottom:12px}
+.web-hr-screen .web-hr-confirmation-note strong{font-size:.84rem}
+.web-hr-screen .web-hr-confirmation-note p{font-size:.8rem}
+.web-hr-screen .web-hr-evidence-qualification{padding:18px;gap:14px}
+.web-hr-screen .intake-evidence-qualifications .web-hr-readonly-qualification{display:grid;grid-template-columns:minmax(0,1fr);gap:12px}
+.web-hr-screen .web-hr-readonly-qualification .intake-field{min-width:0}
+.web-hr-screen .web-hr-readonly-qualification input[readonly],
+.web-hr-screen .web-hr-readonly-qualification textarea[readonly],
+.web-hr-screen .web-hr-readonly-qualification select[disabled]{opacity:1;cursor:default;width:100%;box-sizing:border-box}
+.web-hr-screen .web-hr-readonly-qualification textarea[readonly]{resize:vertical}
+.web-hr-screen .intake-decision-summary{margin:16px 0}
+.web-hr-screen .intake-decision-options.web-hr-decisions{margin-top:18px}
+.web-hr-screen .web-hr-decisions .intake-decision-fields{display:grid;grid-template-columns:1fr;gap:12px}
+.web-hr-screen .web-hr-decision .intake-template-note{margin:0;font-size:.83rem;line-height:1.5}
+.web-hr-screen .web-hr-decision .intake-field{min-width:0}
+.web-hr-screen .web-hr-decision form.intake-decision-form{margin-top:auto}
+@media(max-width:1150px){.web-hr-screen .intake-evidence-qualifications{padding:0;scrollbar-gutter:auto}}
+
+/* Keep Reserve and Decline compact: unlike Invite, they have no schedule fields.
+   Their reason controls should follow the template instead of bottom-aligning
+   with the taller invitation card. */
+.web-hr-screen .intake-decision-options.web-hr-decisions > .web-hr-decision:is([data-web-decision="reserve"],[data-web-decision="decline"]){align-self:start}
+.web-hr-screen .web-hr-decision:is([data-web-decision="reserve"],[data-web-decision="decline"]) form.intake-decision-form{margin-top:0}

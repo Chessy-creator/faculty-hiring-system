@@ -1,0 +1,36 @@
+/* Scoped account dialogs. Reuses the application's modal and form components. */
+.fhs-account-dialog-open { overflow: hidden; }
+.fhs-account-overlay { z-index: 2100; }
+.fhs-account-dialog { max-width: 540px; }
+.fhs-profile-dialog { max-width: 640px; }
+.fhs-account-dialog .modal-body > p { margin: 0; color: #475569; line-height: 1.6; }
+.fhs-account-dialog .modal-footer { margin: 0; }
+.fhs-account-dialog .fhs-logout-confirm { background: #b42318; color: #fff; border: 1px solid #b42318; }
+.fhs-account-dialog .fhs-logout-confirm:hover { background: #912018; border-color: #912018; color: #fff; }
+.fhs-account-dialog .fhs-cancel-action { background: #fff; color: #334155; border: 1px solid #cbd5e1; }
+.fhs-account-dialog .fhs-cancel-action:hover { background: #f1f5f9; }
+.fhs-account-dialog .fhs-profile-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 16px; }
+.fhs-account-dialog .fhs-profile-grid .form-group { min-width: 0; margin-bottom: 12px; }
+.fhs-account-dialog .fhs-profile-grid .form-control { width: 100%; }
+.fhs-account-dialog .fhs-profile-grid input[readonly] { background: #f8fafc; color: #64748b; }
+.fhs-account-dialog .fhs-profile-grid small { display: block; color: #64748b; font-size: .75rem; margin-top: 4px; }
+.fhs-account-dialog .fhs-profile-actions { display: flex; gap: 10px; justify-content: flex-end; margin-top: 12px; }
+.fhs-account-dialog .fhs-legacy-password { border-top: 1px solid #e2e8f0; margin-top: 22px; padding-top: 18px; }
+.fhs-account-dialog .fhs-legacy-password h3 { font-size: 1rem; margin-bottom: 8px; }
+.fhs-account-dialog .fhs-legacy-password p { color: #64748b; font-size: .85rem; margin-bottom: 14px; }
+.fhs-account-dialog .fhs-profile-message { padding: 10px 12px; margin-bottom: 14px; border-radius: 8px; background: #fef2f2; color: #991b1b; font-size: .85rem; }
+.fhs-account-dialog .fhs-profile-message.is-success { background: #eff6ff; color: #1e40af; }
+.fhs-account-dialog .fhs-profile-message[hidden], .fhs-account-dialog .fhs-legacy-password[hidden] { display: none !important; }
+.fhs-sidebar-profile-trigger { border: 0; background: transparent; padding: 0; width: 100%; text-align: left; cursor: pointer; }
+.fhs-sidebar-profile-trigger:hover .sidebar-user-name { color: #bfdbfe; }
+.fhs-sidebar-profile-trigger:focus-visible, .sidebar-logout-btn:focus-visible, .fhs-navbar-profile-trigger:focus-visible { outline: 2px solid #60a5fa; outline-offset: 3px; }
+.fhs-navbar-profile-trigger { border: 0; background: transparent; padding: 0; cursor: pointer; }
+.sidebar-logout-btn { width: 100%; background: transparent; border: 0; text-align: left; cursor: pointer; font-family: inherit; }
+.fhs-switch-account-btn { width: 100%; cursor: pointer; font-family: inherit; }
+@media (max-width: 560px) {
+    .fhs-account-overlay { padding: 12px; }
+    .fhs-account-dialog .fhs-profile-grid { grid-template-columns: minmax(0, 1fr); }
+    .fhs-account-dialog .modal-header { padding: 16px; }
+    .fhs-account-dialog .modal-body { padding: 16px; }
+    .fhs-account-dialog .modal-footer { padding: 14px 16px; }
+}

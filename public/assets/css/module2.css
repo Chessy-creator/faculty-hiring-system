@@ -1,0 +1,175 @@
+/* public/assets/css/module2.css - Applicant & Faculty profiles matching Pages 3 and 6 of Sample UI */
+
+/* Identity & Profile Banner (Pages 3 & 6) */
+.profile-identity-block {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-subtle, #e2e8f0);
+    flex-wrap: wrap;
+}
+
+.profile-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #2563eb 0%, #1d4ed8 100%);
+    color: #ffffff;
+    font-size: 1.4rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    box-shadow: 0 4px 10px rgba(37, 99, 235, 0.25);
+}
+
+.profile-avatar.avatar-green {
+    background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+    box-shadow: 0 4px 10px rgba(16, 185, 129, 0.25);
+}
+
+.profile-identity-info {
+    flex: 1;
+    min-width: 200px;
+}
+
+.profile-identity-info h3 {
+    font-size: 1.45rem;
+    font-weight: 700;
+    color: var(--text-heading, #0f172a);
+    margin-bottom: 4px;
+}
+
+.profile-identity-info .meta-text {
+    font-size: 0.88rem;
+    color: var(--text-muted, #64748b);
+}
+
+/* Key Stats Badge Pills Row (Page 6) */
+.faculty-stats-strip {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 24px;
+    padding: 12px 18px;
+    background: #f8fafc;
+    border: 1px solid var(--border-subtle, #e2e8f0);
+    border-radius: var(--radius-md, 10px);
+}
+
+.faculty-stat-pill {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    background: #ffffff;
+    border: 1px solid var(--border-subtle, #e2e8f0);
+    border-radius: var(--radius-full, 9999px);
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #334155;
+}
+
+.faculty-stat-pill strong {
+    color: var(--brand-primary, #1d4ed8);
+}
+
+/* Profile Key-Value Meta Grid (Page 6) */
+.profile-meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px 24px;
+}
+
+.profile-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-subtle, #e2e8f0);
+}
+
+.profile-card-header h4 {
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--text-heading, #0f172a);
+    margin: 0;
+}
+
+/* Status Alert Banner (e.g. Page 6: "✓ Hiring Process Completed - Now Active Faculty") */
+.status-banner-success {
+    background-color: #ecfdf5;
+    border: 1px solid #a7f3d0;
+    border-radius: var(--radius-md, 10px);
+    padding: 14px 20px;
+    color: #047857;
+    font-weight: 600;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 24px;
+}
+
+.status-banner-success svg,
+.status-banner-success .icon {
+    width: 20px;
+    height: 20px;
+    color: #10b981;
+}
+
+/* Applications History Table in Applicant Profile */
+.applications-list-table {
+    width: 100%;
+    margin-top: 14px;
+}
+
+/* Applicant profile: compact, readable applications and pipeline */
+.applicant-applications-scroll {width:100%;overflow-x:auto;overscroll-behavior-x:contain;}
+.applicant-applications-table {width:100%;min-width:1280px;table-layout:fixed;}
+.applicant-applications-table th,.applicant-applications-table td {padding:14px 11px;vertical-align:middle;overflow-wrap:anywhere;line-height:1.5;}
+/* Keep controls in the same row even when the vacancy cell has helper text. */
+.applicant-applications-table tbody td {vertical-align:top;padding-top:21px;padding-bottom:21px;}
+.applicant-applications-table tbody td:nth-child(1),
+.applicant-applications-table tbody td:nth-child(2),
+.applicant-applications-table tbody td:nth-child(5),
+.applicant-applications-table tbody td:nth-child(6) {padding-top:32px;}
+/* For users without editable dropdowns, keep the text on the same baseline. */
+.applicant-applications-table tbody td:nth-child(3):not(:has(select)),
+.applicant-applications-table tbody td:nth-child(4):not(:has(select)) {padding-top:32px;}
+.applicant-applications-table tbody td:nth-child(7) > .status-badge {margin-top:8px;}
+.applicant-applications-table th {font-size:.7rem;letter-spacing:.035em;white-space:normal;}
+.applicant-applications-table th:nth-child(1){width:11%;}
+.applicant-applications-table th:nth-child(2){width:8%;}
+.applicant-applications-table th:nth-child(3){width:12%;}
+.applicant-applications-table th:nth-child(4){width:21%;}
+.applicant-applications-table th:nth-child(5){width:9%;}
+.applicant-applications-table th:nth-child(6){width:9%;}
+.applicant-applications-table th:nth-child(7){width:14%;}
+.applicant-applications-table th:nth-child(8){width:16%;text-align:center;}
+.applicant-applications-table .btn {white-space:nowrap;}
+.applicant-settings-select {min-width:100%;width:100%;padding:8px 6px;font-size:.8rem;}
+.applicant-vacancy-hint {margin-top:6px;color:#64748b;font-size:.73rem;line-height:1.4;}
+.applicant-vacancy-hint--attention {color:#9a5b08;}
+.applicant-settings-actions {text-align:center;white-space:nowrap;}
+.applicant-settings-actions form {display:inline-flex;align-items:center;justify-content:center;vertical-align:middle;margin:0;}
+.applicant-settings-actions .btn {display:inline-flex;align-items:center;justify-content:center;margin:0;padding:6px 8px;}
+.applicant-settings-actions > a.btn {display:inline-flex;justify-content:center;align-items:center;width:auto;margin:0 0 0 8px;vertical-align:middle;text-align:center;}
+.applicant-activity-details {margin-top:7px;font-size:.8rem;color:#475569;line-height:1.5;}
+.applicant-pipeline-card {margin-top:20px;}
+.applicant-pipeline-card .profile-card-header h4 {margin:0;}
+.applicant-pipeline-subtitle {font-size:.83rem;color:#64748b;margin-top:6px;line-height:1.5;}
+.applicant-pipeline-steps {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;}
+.applicant-pipeline-step {padding:14px 16px;border:1px solid #e2e8f0;border-radius:10px;background:#f8fafc;min-height:86px;}
+.applicant-pipeline-step--current {background:#eff6ff;border-color:#bfdbfe;}
+.applicant-pipeline-step--completed {background:#f0fdf4;border-color:#bbf7d0;}
+.applicant-pipeline-step-label {font-size:.8rem;font-weight:700;color:#334155;line-height:1.4;}
+.applicant-pipeline-step-detail {font-size:.8rem;margin-top:7px;color:#475569;line-height:1.45;}
+.applicant-pipeline-reason {margin-top:13px;font-size:.82rem;color:#64748b;line-height:1.5;}
+@media (min-width:1500px){.applicant-pipeline-steps{grid-template-columns:repeat(6,minmax(0,1fr));}}
+@media (max-width:720px){.applicant-pipeline-steps{grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media (max-width:450px){.applicant-pipeline-steps{grid-template-columns:1fr;}}

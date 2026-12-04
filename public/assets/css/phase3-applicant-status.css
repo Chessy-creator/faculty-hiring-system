@@ -1,0 +1,37 @@
+.phase3-status-card { width: 100%; }
+.phase3-status-card .phase3-decision-heading { margin: 0 0 8px; font-size: 1rem; }
+.phase3-status-card .phase3-decision-description { margin: 0 0 18px; color: var(--text-muted, #475569); line-height: 1.6; }
+.phase3-status-card .m5-form-group small { display: block; margin-top: 6px; color: var(--text-muted, #64748b); }
+.phase3-confirm { display: flex; align-items: flex-start; gap: 9px; margin-block: 16px; }
+.phase3-confirm input { margin-top: 4px; }
+.phase3-reject-btn { background: #b91c1c; border-color: #b91c1c; color: #fff; }
+.phase3-reject-btn:hover { background: #991b1b; color: #fff; }
+
+.phase3-decision-action + .phase3-decision-action { border-top: 1px solid var(--border-subtle, #e2e8f0); margin-top: 24px; padding-top: 24px; }
+
+/* Keep the shared picker compact, but use the full width of the action panel. */
+.phase3-status-card .fhs-resumption-edit {
+    width:100%; min-width:0; max-width:none; box-sizing:border-box;
+    display:grid; grid-template-columns:minmax(0,1fr); gap:12px 24px;
+    align-items:start;
+}
+.phase3-status-card .fhs-resumption-edit > .m5-form-group {
+    width:100%; min-width:0; max-width:none; margin-bottom:0; box-sizing:border-box;
+}
+.phase3-status-card .fhs-resumption-edit .fhs-schedule-picker { max-width:440px; }
+.phase3-status-card .fhs-resumption-edit .m5-input:not(.fhs-schedule-original) {
+    width:100%; min-width:0; min-height:44px; box-sizing:border-box;
+}
+.phase3-status-card .fhs-resumption-edit > .fhs-itinerary-heading,
+.phase3-status-card .fhs-resumption-edit > .fhs-itinerary-actions {
+    grid-column:1/-1; min-width:0;
+}
+.phase3-status-card .fhs-resumption-edit > .fhs-itinerary-actions {
+    width:100%; box-sizing:border-box; margin-top:0;
+}
+@media (min-width:1150px) {
+    .phase3-status-card .fhs-resumption-edit {
+        grid-template-columns:minmax(0,440px) minmax(0,1fr);
+        row-gap:10px;
+    }
+}

@@ -1,0 +1,42 @@
+/* Shared presentation for HR, Program Head, Academic Head and School Administrator detail screens. */
+.m5-page-wrapper .m5-workflow-context {
+    display: flex; align-items: center; justify-content: space-between; gap: 18px;
+    padding: 18px 22px; margin-bottom: 14px; border: 1px solid #e1e8f2;
+    border-radius: 14px; background: #fff;
+}
+.m5-page-wrapper .m5-workflow-context-identity { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.m5-page-wrapper .m5-workflow-context-identity strong { font-size: 1.18rem; color: #13233f; }
+.m5-page-wrapper .m5-workflow-context-identity > span:last-child { color: #62748e; font-size: .85rem; overflow-wrap: anywhere; }
+.m5-page-wrapper .m5-workflow-context-caption { font-size: .68rem; color: #657c9c; font-weight: 700; letter-spacing: .075em; text-transform: uppercase; }
+.m5-page-wrapper .m5-workflow-context > .m5-badge { flex: 0 0 auto; }
+/* Tabs stay hidden and panels remain visible when JS is unavailable. */
+.m5-page-wrapper .m5-workflow-tabs { display: none; }
+.m5-page-wrapper .m5-workflow-tabs.is-ready {
+    display: flex; flex-wrap: wrap; gap: 5px; align-items: center;
+    padding: 7px; margin-bottom: 18px; border: 1px solid #e1e8f2;
+    border-radius: 13px; background: #fff;
+}
+.m5-page-wrapper .m5-workflow-tab {
+    border: 0; background: transparent; padding: 11px 15px;
+    border-radius: 9px; color: #354963; font: inherit; font-size: .84rem;
+    font-weight: 650; cursor: pointer; transition: background .15s, color .15s;
+}
+.m5-page-wrapper .m5-workflow-tab:hover { background: #edf4ff; color: #1d4ed8; }
+.m5-page-wrapper .m5-workflow-tab[aria-selected="true"] { color: #fff; background: #2563eb; }
+.m5-page-wrapper .m5-workflow-tab:focus-visible { outline: 3px solid #93c5fd; outline-offset: 2px; }
+.m5-page-wrapper .m5-workflow-panel[hidden] { display: none !important; }
+.m5-page-wrapper .m5-workflow-panel { min-width: 0; }
+.m5-page-wrapper .m5-workflow-panel > * + * { margin-top: 16px; }
+.m5-page-wrapper .workflow-activity-card { margin-bottom: 18px; }
+.m5-page-wrapper .m5-workflow-panel > .m5-card { width: 100%; max-width: 100%; }
+.m5-page-wrapper .m5-workflow-panel .m5-info-grid { grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); }
+.m5-page-wrapper .m5-workflow-panel .m5-demo-sidebar { width: 100%; }
+.m5-page-wrapper .m5-workflow-panel .m5-demo-rubric-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.m5-page-wrapper .m5-workflow-panel .m5-form { max-width: 100%; }
+.m5-page-wrapper .m5-workflow-panel .m5-timeline { max-width: 100%; }
+@media (max-width: 760px) {
+    .m5-page-wrapper .m5-workflow-context { align-items: flex-start; flex-wrap: wrap; padding: 15px; }
+    .m5-page-wrapper .m5-workflow-tabs.is-ready { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: thin; }
+    .m5-page-wrapper .m5-workflow-tab { flex: 0 0 auto; white-space: nowrap; padding: 10px 12px; }
+    .m5-page-wrapper .m5-workflow-panel .m5-demo-rubric-grid { grid-template-columns: minmax(0, 1fr); }
+}

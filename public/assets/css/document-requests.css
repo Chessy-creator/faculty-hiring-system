@@ -1,0 +1,34 @@
+.document-request-button {display:inline-flex;align-items:center;justify-content:center;gap:.4rem}
+.document-request-section {margin-top:1.2rem;padding:1rem;border:1px solid #dce4ec;border-radius:12px;background:#fff}
+.document-request-heading {display:flex;align-items:center;justify-content:space-between;gap:.8rem;flex-wrap:wrap;margin-bottom:.7rem}
+.document-request-heading h3 {margin:0;font-size:1rem}
+.document-request-help {color:#64748b;font-size:.87rem;margin:.2rem 0 .8rem}
+.document-request-table {width:100%;border-collapse:collapse;font-size:.9rem}
+.document-request-table th,.document-request-table td {padding:.65rem .6rem;border-bottom:1px solid #e5eaf0;text-align:left;vertical-align:top}
+.document-request-table th {color:#475569;font-weight:600}
+.document-request-table td {overflow-wrap:anywhere}
+.document-request-status {font-weight:600;text-transform:capitalize;white-space:nowrap}
+.document-request-issue {display:block;color:#9f3a12;font-size:.84rem;margin-top:.3rem}
+.document-request-flash {padding:.7rem .85rem;border-radius:8px;margin:.6rem 0;background:#eaf6ef;color:#24583a}
+.document-request-flash--error {background:#fdf0ed;color:#922c24}
+/* Keep Request Document centered in the viewport, including when a global reset affects dialog. */
+.document-request-dialog {border:0;box-shadow:0 16px 55px rgba(15,23,42,.23);padding:0;border-radius:14px;width:min(510px,calc(100vw - 32px));max-width:calc(100vw - 32px);max-height:calc(100dvh - 32px);overflow:auto;box-sizing:border-box;background:#fff;color:#172334}
+.document-request-dialog[open] {position:fixed;inset:0;margin:auto;z-index:1100}
+.document-request-dialog:not([open]) {display:none}
+.document-request-dialog::backdrop {background:rgba(15,23,42,.56)}
+.document-request-dialog .document-request-dialog-body {padding:1.25rem}
+.document-request-dialog h3 {margin:0 0 .35rem;font-size:1.18rem}
+.document-request-dialog p {font-size:.87rem;color:#526276;margin:0 0 1rem}
+.document-request-dialog label {font-weight:600;font-size:.87rem;display:block;margin:.8rem 0 .35rem}
+.document-request-dialog select,.document-request-dialog textarea {display:block;width:100%;max-width:100%;border:1px solid #bac7d4;border-radius:7px;padding:.6rem;background:white;color:#172334;font:inherit}
+.document-request-dialog textarea {min-height:98px;resize:vertical}
+.document-request-actions {display:flex;justify-content:flex-end;gap:.5rem;margin-top:1rem;flex-wrap:wrap}
+.document-request-archive {margin-top:1rem;padding:.7rem;border:1px dashed #cbd5e1;border-radius:8px}
+.document-request-archive summary {cursor:pointer;font-weight:600}
+.document-request-archive ul {margin:.75rem 0 0;padding-left:1.3rem}
+@media(max-width:640px){.document-request-table {display:block;overflow-x:auto}.document-request-dialog .document-request-dialog-body{padding:1rem}}
+
+.document-request-header-actions {display:flex;gap:.55rem;align-items:center;flex-wrap:wrap}
+.document-request-dialog .m3-btn,.document-request-section .m3-btn {border:1px solid #aebdcc;border-radius:7px;background:#fff;color:#18354d;padding:.55rem .8rem;cursor:pointer;font:inherit;font-weight:600;font-size:.88rem}
+.document-request-dialog .m3-btn-primary {background:#1e4972;border-color:#1e4972;color:#fff}
+.document-request-dialog .m3-btn:hover,.document-request-section .m3-btn:hover {filter:brightness(.96)}

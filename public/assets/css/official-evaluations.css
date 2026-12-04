@@ -1,0 +1,29 @@
+/* Shared institutional Interviewer Rating Form, used by all three interview workflows. */
+.m5-page-wrapper .official-interview-paper{margin:1rem 0 1.3rem;border:1px solid #ccd6e2;border-radius:10px;padding:0;overflow:hidden;background:#fff}
+.m5-page-wrapper .official-interview-heading{text-align:center;padding:17px 16px 12px;border-bottom:1px solid #cbd5e1;background:#f8fafc}
+.m5-page-wrapper .official-interview-heading h4{font-weight:800;letter-spacing:.035em;margin:0;color:#122640;font-size:1.12rem}
+.m5-page-wrapper .official-interview-heading p{margin:5px 0 0;color:#64748b;font-size:.8rem}
+.m5-page-wrapper .official-interview-details{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-bottom:1px solid #cbd5e1}
+.m5-page-wrapper .official-interview-details>div{display:flex;flex-direction:column;gap:5px;padding:12px 15px;min-width:0;border-right:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0}
+.m5-page-wrapper .official-interview-details>div:nth-child(2n){border-right:0}
+.m5-page-wrapper .official-interview-details small{font-size:.74rem;font-weight:650;color:#64748b}
+.m5-page-wrapper .official-interview-details strong{font-size:.86rem;overflow-wrap:anywhere}
+.m5-page-wrapper .official-interview-paper .official-rating-note{font-size:.79rem;color:#52637a;line-height:1.55;margin:12px 15px}
+.m5-page-wrapper .official-interview-table-scroll{overflow-x:auto;max-width:100%;scrollbar-width:thin}
+.m5-page-wrapper .official-interview-table{width:100%;min-width:950px;border-collapse:collapse;table-layout:fixed;background:#fff}
+.m5-page-wrapper .official-interview-table th,.m5-page-wrapper .official-interview-table td{border:1px solid #cbd5e1;font-size:.79rem;vertical-align:middle}
+.m5-page-wrapper .official-interview-table thead th{background:#e8edf4;padding:10px 5px;text-align:center;color:#233449;font-weight:800}
+.m5-page-wrapper .official-interview-table thead th:first-child{width:30%;text-align:left;padding-left:13px}
+.m5-page-wrapper .official-interview-table thead th.official-interview-number{width:5.9%}
+.m5-page-wrapper .official-interview-table thead th.official-interview-comments{width:34.6%}
+.m5-page-wrapper .official-interview-table .official-interview-part th{text-align:left;padding:8px 13px;color:#10243e;background:#edf2f7}
+.m5-page-wrapper .official-interview-table .official-interview-category th{text-align:left;padding:8px 13px;color:#273b55;background:#dce4ee;font-weight:800}
+.m5-page-wrapper .official-interview-table .official-interview-aspect{text-align:left;padding:9px 12px;font-weight:550;color:#1e293b}
+.m5-page-wrapper .official-interview-table td.official-interview-select{text-align:center;padding:0}
+.m5-page-wrapper .official-interview-table td.official-interview-select label{display:flex;justify-content:center;align-items:center;min-height:43px;cursor:pointer}
+.m5-page-wrapper .official-interview-table td.official-interview-select input{accent-color:#2563eb;cursor:pointer;width:16px;height:16px;margin:0}
+.m5-page-wrapper .official-interview-table td.official-interview-select:has(input:checked){background:#eaf2ff}
+.m5-page-wrapper .official-interview-table td.official-interview-comment-cell{padding:4px 8px}
+.m5-page-wrapper .official-interview-table td.official-interview-comment-cell input{width:100%;min-width:0;font-size:.8rem;padding:9px 10px}
+.m5-page-wrapper .official-interview-table input:focus-visible{outline:2px solid #2563eb;outline-offset:2px}
+@media(max-width:650px){.m5-page-wrapper .official-interview-details{grid-template-columns:minmax(0,1fr)}.m5-page-wrapper .official-interview-details>div{border-right:0}}

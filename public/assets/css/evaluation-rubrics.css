@@ -1,0 +1,63 @@
+.rubric-nav{display:flex;flex-wrap:wrap;gap:.65rem;margin-bottom:1rem;align-items:center}
+.rubric-edit-table{min-width:710px}.rubric-edit-table td{vertical-align:top}.rubric-edit-table td:nth-child(1){width:24%}.rubric-edit-table td:nth-child(2){width:32%}.rubric-edit-table td:nth-child(3){width:35%}.rubric-edit-table .m5-input{width:100%;min-width:0}.rubric-check{display:flex;gap:.6rem;align-items:flex-start;margin:1rem 0;font-size:.9rem;line-height:1.5}.rubric-check input{margin-top:.2rem;flex:none}.rubric-discard{margin-top:.75rem}.rubric-extract-status{font-size:.85rem;margin:.5rem 0 0}.rubric-criterion-description{display:block;font-weight:400;font-size:.78rem;line-height:1.35;margin-top:.3rem;white-space:normal}.rubric-nav .m5-btn[aria-current=page]{font-weight:700}
+
+
+/* Match the Applicant Intake analysis modal; native dialog blocks the app. */
+body.rubric-analysis-running{overflow:hidden}
+.rubric-analysis-dialog{width:min(100%,490px);box-sizing:border-box;display:flex;flex-direction:column;align-items:center;gap:15px;padding:38px 36px 34px;background:#fff;border:1px solid #e2e8f0;border-radius:20px;box-shadow:0 24px 70px rgba(0,0,0,.28);color:#0f172a;text-align:center}
+.rubric-analysis-spinner{height:55px;width:55px;box-sizing:border-box;border-radius:50%;border:5px solid #dbeafe;border-top-color:#2563eb;animation:rubric-analysis-spin .9s linear infinite}
+.rubric-analysis-eyebrow{font-size:.72rem;letter-spacing:.08em;font-weight:800;color:#2563eb}
+.rubric-analysis-dialog h2{font-size:1.45rem;line-height:1.25;margin:0;color:#0f172a}
+.rubric-analysis-dialog p{margin:0;line-height:1.55;font-size:.9rem;color:#475569;overflow-wrap:anywhere}
+.rubric-analysis-progress{height:7px;width:100%;overflow:hidden;border-radius:999px;background:#e2e8f0;margin:4px 0 0}
+.rubric-analysis-progress span{display:block;width:35%;height:100%;background:#2563eb;border-radius:999px;animation:rubric-analysis-slide 1.8s ease-in-out infinite alternate}
+.rubric-analysis-dialog .rubric-analysis-status{font-weight:700;color:#1e3a8a}
+.rubric-analysis-dialog .rubric-analysis-note{font-size:.8rem;color:#64748b}
+@keyframes rubric-analysis-spin{to{transform:rotate(360deg)}}
+@keyframes rubric-analysis-slide{from{transform:translateX(0)}to{transform:translateX(185%)}}
+@media(max-width:560px){.rubric-analysis-overlay{padding:16px}.rubric-analysis-dialog{padding:28px 20px;gap:13px}.rubric-analysis-dialog h2{font-size:1.25rem}}
+@media(prefers-reduced-motion:reduce){.rubric-analysis-spinner,.rubric-analysis-progress span{animation:none}.rubric-analysis-progress span{width:70%}}
+.rubric-analysis-overlay{position:fixed;inset:0;margin:auto;padding:0;border:0;background:transparent;color:#0f172a;max-width:calc(100vw - 48px);max-height:calc(100dvh - 48px);width:490px;overflow:auto}
+.rubric-analysis-overlay:not([open]){display:none}
+.rubric-analysis-overlay::backdrop{background:rgba(15,23,42,.76);backdrop-filter:blur(5px);-webkit-backdrop-filter:blur(5px)}
+.rubric-analysis-overlay .rubric-analysis-dialog{width:100%}
+@media(max-width:560px){.rubric-analysis-overlay{padding:0;max-width:calc(100vw - 32px);max-height:calc(100dvh - 32px)}}
+
+/* Keep links and submit buttons on one aligned action row, wrapping together on narrow screens. */
+.rubric-actions-cell{vertical-align:middle!important;text-align:right}
+.rubric-actions-heading{text-align:right!important}
+.rubric-actions{display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:.4rem}
+.rubric-actions .rubric-action-form{display:contents;margin:0;padding:0}
+.rubric-actions .m5-btn{display:inline-flex;align-items:center;justify-content:center;min-height:34px;margin:0;white-space:nowrap;box-sizing:border-box;font-size:.78rem;line-height:1.25;padding:.45rem .65rem}
+.rubric-draft-label{font-size:.78rem;color:#1d4ed8;margin-top:.25rem}
+#saved-drafts,#rubric-editor,#rubric-version,#rubric-extract{scroll-margin-top:90px}
+
+@media(min-width:1250px){.rubric-actions{flex-wrap:nowrap}.rubric-actions-cell{white-space:nowrap}}
+
+#rubric-history,#source-tools{scroll-margin-top:90px}
+
+/* Collapsible criteria editor, with the loaded version always visible. */
+.rubric-editor-summary{cursor:pointer;padding:.25rem 0;line-height:1.6}
+.rubric-editor-summary .rubric-editor-title{font-size:1rem;font-weight:700;margin-right:.75rem}
+.rubric-editor-summary .m5-badge{white-space:normal;display:inline-block;vertical-align:middle}
+.rubric-editor-summary:focus-visible{outline:2px solid #2563eb;outline-offset:4px}
+.rubric-editor-details[open] .rubric-editor-summary{border-bottom:1px solid #e2e8f0;padding-bottom:.75rem}
+.rubric-editor-body{padding-top:.75rem}.rubric-reactivate{margin-top:1rem}
+
+/* Separate rubric type from management section navigation. */
+.rubric-type-nav{margin-bottom:.65rem}
+.rubric-section-nav{border-top:1px solid #e2e8f0;padding-top:.75rem;margin-bottom:1rem}
+
+/* Read-only rubric form and compact management actions. */
+.rubric-preview-header{gap:1rem;flex-wrap:wrap;align-items:center}
+.rubric-preview-header .m5-card-title{margin-bottom:.4rem}
+.rubric-preview-note{font-size:.85rem;color:#64748b;margin-bottom:.8rem}
+.rubric-form-preview{margin-top:1rem}
+.rubric-form-preview input[disabled],.rubric-form-preview select[disabled],.rubric-form-preview textarea[disabled]{cursor:default}
+.rubric-form-preview .m5-demo-rate-choice,.rubric-form-preview .official-interview-select label{cursor:default}
+.rubric-preview-feedback{margin-top:1rem;display:grid;gap:.6rem}
+.rubric-preview-feedback h4{margin:0}
+.rubric-preview-feedback label{display:grid;gap:.35rem;font-size:.85rem}
+.rubric-source-details summary{cursor:pointer}
+.rubric-source-body{padding-top:1rem}
+#active-rubric{scroll-margin-top:90px}

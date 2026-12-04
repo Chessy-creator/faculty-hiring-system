@@ -1,0 +1,6 @@
+.m3-document-view .m3-pis-detail-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 1.25rem; align-items: start; }
+.m3-pis-section-list { list-style: none; margin: 1rem 0; padding: 0; }
+.m3-pis-section-list li { padding: 0.875rem 0; border-bottom: 1px solid #e5e7eb; display: flex; flex-direction: column; gap: .3rem; }
+.m3-pis-section-list li:first-child { border-top: 1px solid #e5e7eb; }
+.m3-pis-section-list span { color: #64748b; font-size: .875rem; }
+@media (max-width: 1050px) { .m3-document-view .m3-pis-detail-grid { grid-template-columns: minmax(0, 1fr); } }
